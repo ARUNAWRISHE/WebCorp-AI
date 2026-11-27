@@ -110,7 +110,21 @@ button,input,select{font:inherit;color:inherit}
 .insc{border-radius:16px;padding:16px 18px;border:1px solid var(--line);box-shadow:var(--shadow)}
 .insc h2{margin:0 0 8px;font-size:16px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .insc p{margin:0 0 8px}
-.insc.blue{background:var(--t-blue)}.insc.green{background:var(--t-green)}.insc.amber{background:var(--t-amber)}.insc.grey{background:var(--t-grey)}
+.insc.blue,.insc.green,.insc.amber,.insc.grey{background:var(--panel);box-shadow:none}
+.insc.blue h2 svg{color:var(--link)}.insc.green h2 svg{color:var(--ok)}.insc.amber h2 svg{color:var(--warn)}.insc.grey h2 svg{color:var(--muted)}
+/* ---- key facts ledger: the one place a profile spends its emphasis; every tile opens its sources ---- */
+.kf{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 14px}
+.kf button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:104px;min-width:0;padding:13px 16px;border:0;background:transparent;text-align:left;cursor:pointer;
+  box-shadow:1px 0 0 var(--line),0 1px 0 var(--line);transition:background .15s ease}
+.kf button:hover{background:var(--panel2)}
+.kf .kl{font-size:13px;font-weight:600;color:var(--muted)}
+.kf .kv2{font-size:21px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums;overflow-wrap:break-word;max-width:100%}
+.kf .kv2.none{font-size:16px;font-weight:600;color:var(--muted)}
+.kf .kd{font-size:13px;color:var(--muted);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:100%}
+.kf .ks{margin-top:auto;padding-top:4px;font-size:13px;font-weight:600;color:var(--link)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0 0;color:var(--muted);font-size:13.5px}.meta b{color:var(--ink)}
+.fl{display:block;margin-top:4px;font-size:13px;color:var(--muted)}
+@media (max-width:600px){.kf{grid-template-columns:repeat(2,minmax(0,1fr))}.kf button{min-height:96px;padding:12px 14px}.kf .kv2{font-size:18px}}
 .tag{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--panel);border:1px solid var(--line);margin-left:auto}
 .insc ul{margin:0;padding-left:18px}
 .insc details{margin:2px 0 8px}.insc summary{cursor:pointer;color:var(--link);font-weight:600;font-size:13px;display:flex;align-items:center;min-height:44px}
@@ -303,13 +317,14 @@ function renderStrip(){
 
 /* ---------- list ---------- */
 function itemHtml(c){
-  var okN=0,dots=ORDER.map(function(s){var st=c.s[s]||"not_applicable",d=ST[st]||ST.failed;if(st==="available")okN++;
-    return'<span class="dot st-'+(ST[st]?st:"failed")+'" title="'+esc(SEC[s][0]+": "+d[0])+'">'+d[1]+'</span>'}).join("");
+  var found=[],jobs=c.cl.filter(function(x){return x[1]==="job_posting"&&x[4]==="available"}).length;
+  if(hasField(c,["official_website"]))found.push("Website");if(hasField(c,["news_item"]))found.push("News");
+  if(jobs)found.push(jobs+" job"+(jobs===1?"":"s"));if(hasField(c,["social_profile"]))found.push("Profiles");
   return'<div class="item'+(S.cur===c.o?" active":"")+'" role="listitem">'+
    '<label class="cbw"><input type="checkbox" class="cb" data-c="'+c.o+'" aria-label="Select '+esc(c.n)+' for comparison"'+(S.sel[c.o]?" checked":"")+'></label>'+
    '<button type="button" class="open" data-o="'+c.o+'"'+(S.cur===c.o?' aria-current="true"':'')+'>'+
    '<span class="im"><span class="nm">'+esc(c.n)+'</span><span class="sb">'+fmtOrg(c.o)+' · '+esc(c.fd)+(c.m?' · '+esc(c.m):'')+'</span>'+
-   '<span class="sr">'+okN+' of '+ORDER.length+' sections available</span><span class="dots" aria-hidden="true">'+dots+'</span></span>'+
+   '<span class="fl">'+(found.length?"Found: "+found.join(", "):"Registry data only")+'</span></span>'+
    '<span class="chev" aria-hidden="true">'+ic("chev",16)+'</span></button></div>'}
 function renderList(){
   var rows=sorted(DATA.filter(pass));$("count").textContent=num(rows.length);
@@ -331,7 +346,7 @@ function factsTable(c,s){
   var rows=c.cl.filter(function(x){return x[0]===s});
   return'<table class="facts"><tbody>'+rows.map(function(x){
     var link=safe(x[7]),val=link&&x[4]==="available"?'<a href="'+esc(link)+'" target="_blank" rel="noopener noreferrer">'+esc(x[3])+'</a>':esc(x[3]);
-    return'<tr><td class="l">'+esc(x[2])+(x[5]?'<br><span class="mut">'+esc(x[5])+'</span>':'')+'</td><td>'+badge(x[4],true)+(x[8]?'<span class="stale">STALE — carried from previous run</span>':'')+
+    return'<tr><td class="l">'+esc(x[2])+(x[5]?'<br><span class="mut">'+esc(x[5])+'</span>':'')+'</td><td>'+badge(x[4],true)+(x[8]?'<span class="stale">STALE, carried from the previous run</span>':'')+
       '<div class="val">'+val+'</div><div class="src">'+srcHtml(c,x[6])+'</div></td></tr>'}).join("")+'</tbody></table>'}
 function kvHtml(rows){return'<div class="kv">'+rows.map(function(r){var u=safe(r[2]);
   return'<div class="k">'+esc(r[0])+'</div><div class="v">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(r[1])+'</a>':esc(r[1]))+'</div>'}).join("")+'</div>'}
@@ -358,24 +373,30 @@ function evidenceCard(c){
    '<span style="margin-left:auto;display:flex;gap:6px"><button class="btn" data-act="evprev" aria-label="Previous evidence">‹</button><button class="btn" data-act="evnext" aria-label="Next evidence">›</button></span></h2>'+
    '<div class="kv"><div class="k">Source</div><div class="v">'+esc(e[3])+' · '+esc((e[1]||"").slice(0,10))+'</div>'+
    '<div class="k">URL</div><div class="v">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(e[0])+'</a>':esc(e[0]))+'</div>'+
-   '<div class="k">Content hash</div><div class="v">'+esc(e[2])+'…</div><div class="k">Evidence span</div><div class="v">'+(e[4]?'“'+esc(e[4])+'”':'—')+'</div></div></section>'}
+   '<div class="k">Content hash</div><div class="v">'+esc(e[2])+'…</div><div class="k">Evidence span</div><div class="v">'+(e[4]?'“'+esc(e[4])+'”':'None recorded')+'</div></div></section>'}
 function summaryHtml(t){
   if(!t)return'<p>No facts were found for this company.</p>';
   var parts=t.split(/(?<=[.!?"])\s+(?=[A-ZÆØÅ])/);
   if(parts.length<=3||t.length<420)return'<p>'+esc(t)+'</p>';
   return'<p>'+esc(parts.slice(0,2).join(" "))+'</p><details><summary>Read the full summary ('+(parts.length-2)+' more sentences)</summary><p>'+esc(parts.slice(2).join(" "))+'</p></details>'}
+function kfHtml(c){
+  if(!c.kf||!c.kf.length)return"";
+  return'<div class="kf" role="list" aria-label="Key facts">'+c.kf.map(function(k){var none=/^(Not |None )/.test(k[1]);
+    return'<button type="button" role="listitem" data-act="details" data-sec="'+esc(k[3])+'" aria-haspopup="dialog" aria-label="'+esc(k[0]+": "+k[1]+". Show sources")+'">'+
+      '<span class="kl">'+esc(k[0])+'</span><span class="kv2'+(none?" none":"")+'">'+esc(k[1])+'</span><span class="kd">'+esc(k[2])+'</span><span class="ks">Sources '+ic("chev",12)+'</span></button>'}).join("")+'</div>'}
 function detailHtml(c){
   var f=newest(c),ok=c.t==="completed",ec=c.ec,web=safe(c.w);
   var h='<button class="btn back" data-act="back">‹ Companies</button>'+
-   '<div class="hero"><div><h1>'+esc(c.n)+' '+(ok?'<span class="st st-available"><i>✓</i>COMPLETED</span>':'<span class="st st-failed"><i>✕</i>RUN FAILED</span>')+'</h1>'+
+   '<div class="hero"><div><h1>'+esc(c.n)+(ok?'':' <span class="st st-failed"><i>✕</i>RUN FAILED</span>')+'</h1>'+
    '<div class="sub2">Org no: <b>'+fmtOrg(c.o)+'</b> · '+esc(c.fd)+(c.m?' · '+ic("mappin",14)+' '+esc(c.m):'')+'</div>'+
-   '<div class="chips"><span class="chip">Evidence <b>'+num(ec[0])+' / '+num(ec[1])+'</b> claims · '+pct(ec[0],ec[1])+'</span><span class="chip">Last verified <b>'+esc(f||c.rd||"n/a")+'</b></span>'+
-   (c.pr?'<span class="chip">Compared with run <b>'+esc(c.pr)+'</b></span>':'<span class="chip">First run — no earlier snapshot</span>')+'</div></div>'+
+   '<p class="meta"><span>Sources for <b>'+num(ec[0])+' of '+num(ec[1])+'</b> facts</span><span>Last verified <b>'+esc(f||c.rd||"n/a")+'</b></span>'+
+   (c.pr?'<span>Compared with run <b>'+esc(c.pr)+'</b></span>':'<span>First run, no earlier snapshot</span>')+'</p></div>'+
    '<div class="links"><a class="btn" href="https://virksomhet.brreg.no/nb/oppslag/enheter/'+c.o+'" target="_blank" rel="noopener noreferrer">'+ic("ext",15)+' Brønnøysund register</a>'+
    (web?'<a class="btn" href="'+esc(web)+'" target="_blank" rel="noopener noreferrer">'+ic("ext",15)+' '+esc(web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))+'</a>':'')+'</div></div>';
   var what=c.wd?'<p>'+esc(c.wd)+'</p><p class="mut" style="font-size:12.5px">Plain-English paraphrase of the cited registered purpose by a local language model. Check the source facts below.</p>':
     c.wp?'<p>'+esc(c.wp)+'</p><p class="mut" style="font-size:12.5px">Registered activity text from Enhetsregisteret (Norwegian, unedited).</p>':'<p>'+badge("not_available",true)+' No registered activity text was found.</p>';
   var chg=c.chg||(c.pr?"No material changes were detected since the previous run.":"First run for this company, so there is nothing to compare yet.");
+  h+=kfHtml(c);
   h+='<div class="ins"><section class="insc blue"><h2>'+ic("doc",20)+' What it does<span class="tag">'+(c.wd?"Machine paraphrase":c.wp?"Registry text":"No text")+'</span></h2>'+what+'</section>'+
    '<section class="insc green"><h2>'+ic("bars",20)+' Cited summary</h2>'+summaryHtml(c.sum)+'<p class="mut" style="font-size:12.5px">Every sentence is built from verified claims listed below.</p></section>'+
    '<div class="col"><section class="insc amber"><h2>'+ic("bolt",20)+' What changed<span class="tag">'+c.ch.length+' change'+(c.ch.length===1?"":"s")+'</span></h2><p>'+esc(chg)+'</p>'+
@@ -452,7 +473,7 @@ function init(){
   setTheme(document.documentElement.getAttribute("data-theme")||"light");
   renderStrip();buildPops();renderList();syncSidebar();updateSel();
   var savedStrip=null;try{savedStrip=localStorage.getItem("sp-strip")}catch(e){}
-  setCoverage(savedStrip?savedStrip==="open":window.innerWidth>900);
+  setCoverage(savedStrip==="open");
   function hh(){document.documentElement.style.setProperty("--hh",$("top").offsetHeight+"px")}hh();window.addEventListener("resize",hh);
   $("q").addEventListener("input",function(){setQ(this.value)});$("q2").addEventListener("input",function(){setQ(this.value)});
   $("sort").addEventListener("change",function(){S.sort=this.value;renderList()});
@@ -486,6 +507,7 @@ function init(){
     else if(e.key==="Escape"){closePops();if(!$('detailModal').hidden)closeModal()}
     else if(e.key==="Tab"&&!$("detailModal").hidden){var f=[].slice.call($("detailModal").querySelectorAll('button,a[href],summary,input,select,[tabindex]:not([tabindex="-1"])')).filter(function(x){return x.offsetParent!==null});
       if(f.length){var a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){z.focus();e.preventDefault()}else if(!e.shiftKey&&document.activeElement===z){a.focus();e.preventDefault()}}}});
+  window.addEventListener("hashchange",function(){var h=(location.hash||"").match(/^#(\d{9})$/);if(h&&h[1]!==S.cur&&byOrg(h[1]))show(h[1])});
   var m=(location.hash||"").match(/^#(\d{9})$/);
   if(m&&byOrg(m[1]))show(m[1]);else if(DATA.length&&window.innerWidth>900)show(sorted(DATA.filter(pass))[0].o)}
 init();

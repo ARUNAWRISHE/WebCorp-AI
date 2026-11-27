@@ -1,8 +1,8 @@
 {
-  "run_id": "smoke-100-final",
-  "agent_version": "signalpost-agent/1.0",
-  "started_at": "2026-10-08T16:12:31Z",
-  "completed_at": "2026-10-08T16:18:52Z",
+  "run_id": "smoke-100-final-v2",
+  "agent_version": "signalpost-agent/1.1",
+  "started_at": "2026-11-27T18:35:31Z",
+  "completed_at": "2026-11-27T18:38:51Z",
   "input": "companies.jsonl",
   "input_count": 100,
   "emitted_envelopes": 100,
@@ -19,90 +19,90 @@
   },
   "validation_failures": [],
   "time_budget_seconds": 900.0,
-  "elapsed_seconds": 381.5,
-  "phase_a_seconds": 86.0,
+  "elapsed_seconds": 200.5,
+  "phase_a_seconds": 147.5,
   "per_company_runtime": {
     "n": 100,
-    "p50_ms": 23562.0,
-    "p95_ms": 46422.0,
-    "max_ms": 69046.0
+    "p50_ms": 26203.0,
+    "p95_ms": 64297.0,
+    "max_ms": 114797.0
   },
   "module_runtime": {
     "filing_years": {
       "n": 100,
       "p50_ms": 0.0,
       "p95_ms": 0.0,
-      "max_ms": 16
+      "max_ms": 15
     },
     "financials": {
       "n": 100,
-      "p50_ms": 3843.0,
-      "p95_ms": 7125.0,
-      "max_ms": 13094
+      "p50_ms": 2592.0,
+      "p95_ms": 6625.0,
+      "max_ms": 11157
     },
     "group": {
       "n": 100,
       "p50_ms": 0.0,
-      "p95_ms": 3485.0,
-      "max_ms": 4625
+      "p95_ms": 1969.0,
+      "max_ms": 4437
     },
     "jobs": {
       "n": 100,
-      "p50_ms": 593.0,
-      "p95_ms": 686.0,
-      "max_ms": 718
+      "p50_ms": 484.0,
+      "p95_ms": 530.0,
+      "max_ms": 532
     },
     "registers": {
       "n": 100,
       "p50_ms": 0.0,
-      "p95_ms": 1187.0,
-      "max_ms": 1625
+      "p95_ms": 875.0,
+      "max_ms": 1202
     },
     "registry": {
       "n": 100,
-      "p50_ms": 3516.0,
-      "p95_ms": 7015.0,
-      "max_ms": 24406
+      "p50_ms": 2420.0,
+      "p95_ms": 6312.0,
+      "max_ms": 11530
     },
     "roles": {
       "n": 100,
-      "p50_ms": 7500.0,
-      "p95_ms": 10890.0,
-      "max_ms": 21125
+      "p50_ms": 7187.0,
+      "p95_ms": 10812.0,
+      "max_ms": 14170
     },
     "website": {
       "n": 100,
-      "p50_ms": 3203.0,
-      "p95_ms": 22093.0,
-      "max_ms": 47171
+      "p50_ms": 7062.0,
+      "p95_ms": 41562.0,
+      "max_ms": 95156
     },
     "website_extract": {
-      "n": 10,
-      "p50_ms": 2218.0,
-      "p95_ms": 26453.0,
-      "max_ms": 26453
+      "n": 11,
+      "p50_ms": 7968.0,
+      "p95_ms": 28390.0,
+      "max_ms": 28390
     },
     "wikidata": {
       "n": 100,
       "p50_ms": 0.0,
       "p95_ms": 0.0,
-      "max_ms": 46
+      "max_ms": 0
     },
     "workplaces": {
       "n": 100,
-      "p50_ms": 3811.0,
-      "p95_ms": 6421.0,
-      "max_ms": 13468
+      "p50_ms": 3484.0,
+      "p95_ms": 4702.0,
+      "max_ms": 11483
     }
   },
   "requests": {
-    "total": 1380,
-    "per_company_mean": 10.6,
-    "background_lanes": 317
+    "total": 1776,
+    "per_company_mean": 14.4,
+    "background_lanes": 335
   },
-  "bytes": 51461748,
+  "bytes": 77993925,
   "third_party_cost_usd": 0.0,
-  "peak_rss_bytes": 651276288,
+  "peak_rss_bytes": 708505600,
   "coverage": {
     "legal_name": {
       "companies_available": 100,
@@ -131,7 +131,7 @@
     "business_address": {
       "companies_available": 100,
       "company_coverage": 1.0,
-      "available_claims": 125,
+      "available_claims": 124,
       "states": {
         "available": 100
       }
@@ -170,11 +170,11 @@
       }
     },
     "public_brand_name": {
-      "companies_available": 2,
-      "company_coverage": 0.02,
-      "available_claims": 2,
+      "companies_available": 1,
+      "company_coverage": 0.01,
+      "available_claims": 1,
       "states": {
-        "available": 2
+        "available": 1
       }
     },
     "annual_account_metric": {
@@ -194,80 +194,77 @@
       }
     },
     "filed_account_years": {
-      "companies_available": 100,
-      "company_coverage": 1.0,
-      "available_claims": 100,
+      "companies_available": 96,
+      "company_coverage": 0.96,
+      "available_claims": 96,
       "states": {
-        "available": 100
+        "available": 96,
+        "blocked": 4
       }
     },
     "role": {
       "companies_available": 100,
       "company_coverage": 1.0,
-      "available_claims": 387,
+      "available_claims": 386,
       "states": {
         "available": 100
       }
     },
     "group_relation": {
-      "companies_available": 8,
-      "company_coverage": 0.08,
-      "available_claims": 12,
+      "companies_available": 9,
+      "company_coverage": 0.09,
+      "available_claims": 14,
       "states": {
-        "available": 8
+        "available": 9
       }
     },
     "registered_workplace": {
-      "companies_available": 73,
-      "company_coverage": 0.73,
-      "available_claims": 76,
+      "companies_available": 74,
+      "company_coverage": 0.74,
+      "available_claims": 77,
       "states": {
-        "available": 73,
-        "not_available": 27
+        "available": 74,
+        "not_available": 26
       }
     },
     "website_address": {
-      "companies_available": 1,
-      "company_coverage": 0.01,
-      "available_claims": 1,
-      "states": {
-        "available": 1
-      }
+      "companies_available": 0,
+      "company_coverage": 0.0,
+      "available_claims": 0,
+      "states": {}
     },
     "registry_website": {
-      "companies_available": 7,
-      "company_coverage": 0.07,
-      "available_claims": 7,
+      "companies_available": 2,
+      "company_coverage": 0.02,
+      "available_claims": 2,
       "states": {
-        "available": 7
+        "available": 2
       }
     },
     "official_website": {
-      "companies_available": 7,
-      "company_coverage": 0.07,
-      "available_claims": 7,
+      "companies_available": 9,
+      "company_coverage": 0.09,
+      "available_claims": 9,
       "states": {
-        "available": 7,
-        "not_available": 73,
-        "failed": 4,
-        "ambiguous": 16
+        "available": 9,
+        "not_available": 72,
+        "ambiguous": 19
       }
     },
     "website_description": {
-      "companies_available": 7,
-      "company_coverage": 0.07,
-      "available_claims": 7,
+      "companies_available": 8,
+      "company_coverage": 0.08,
+      "available_claims": 8,
       "states": {
-        "available": 7
+        "available": 8
       }
     },
     "social_profile": {
       "companies_available": 3,
       "company_coverage": 0.03,
-      "available_claims": 8,
+      "available_claims": 7,
       "states": {
-        "not_available": 93,
-        "failed": 4,
+        "not_available": 97,
         "available": 3
       }
     },
@@ -280,11 +277,12 @@
       }
     },
     "job_posting": {
-      "companies_available": 0,
-      "company_coverage": 0.0,
-      "available_claims": 0,
+      "companies_available": 1,
+      "company_coverage": 0.01,
+      "available_claims": 1,
       "states": {
-        "not_available": 100
+        "not_available": 99,
+        "available": 1
       }
     },
     "careers_page": {
@@ -296,10 +294,9 @@
     "news_item": {
       "companies_available": 4,
       "company_coverage": 0.04,
-      "available_claims": 32,
+      "available_claims": 63,
       "states": {
-        "not_available": 92,
-        "failed": 4,
+        "not_available": 96,
         "available": 4
       }
     },
@@ -326,7 +323,7 @@
     "registry_event": {
       "companies_available": 100,
       "company_coverage": 1.0,
-      "available_claims": 900,
+      "available_claims": 915,
       "states": {
         "available": 100
       }
@@ -334,31 +331,31 @@
   },
   "website_discovery_sources": {
     "email_domain": 1,
-    "guessed_domain": 5,
-    "registry": 1
+    "registry": 2,
+    "guessed_domain": 6
   },
   "changes": {},
   "previous_snapshot": null,
   "connectors": {
     "nav_job_feed": {
       "status": "available",
-      "note": "9838 active ads indexed from 209 feed pages (0 cached) covering 90 days",
+      "note": "9426 active ads indexed from 231 feed pages (0 cached) covering 90 days",
       "employer_known_for_active_ads": [
-        9500,
-        9838
+        9426,
+        9426
       ],
-      "ad_details_fetched_this_run": 374
+      "ad_details_fetched_this_run": 1
     },
     "wikidata": {
       "status": "available",
       "note": "1 organisation numbers matched Wikidata items"
     },
     "filing_years_lane": {
-      "checked": 100
+      "checked": 96
     },
     "sector_registers": {
-      "smilefjes": "available (48595 inspections)",
-      "renhold": "available (7933 companies)"
+      "smilefjes": "available (48704 inspections)",
+      "renhold": "available (8053 companies)"
     },
     "local_llm": {
       "enabled": false,

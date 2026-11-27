@@ -28,12 +28,20 @@ PARKED_MARKERS = (
 DECLARED_SOURCES = {"registry", "wikidata", "subunit_registry"}
 ROOT_SEGMENTS = {"no", "nb", "nn", "nb-no", "no-nb", "en", "en-gb", "en-us", "se", "sv", "da", "dk", "de", "fi", "norsk", "english",
                  "index.html", "index.php", "index.htm", "home", "hjem", "forside", "default.aspx", "start"}
+BUSINESS_TYPES = {"Organization", "Corporation", "LocalBusiness", "Store", "Restaurant", "FoodEstablishment", "ProfessionalService",
+                  "HomeAndConstructionBusiness", "AutomotiveBusiness", "FinancialService", "LegalService", "MedicalBusiness", "LodgingBusiness",
+                  "NGO", "EducationalOrganization", "SportsOrganization", "Dentist", "HealthAndBeautyBusiness"}
 PLACEHOLDER_ORGS = {"123456789", "987654321", "999999999", "000000000", "111111111", "123123123"}
 
 
 def fold(text: str) -> str:
     text = str(text or "").translate(str.maketrans({"ø": "o", "Ø": "O", "å": "a", "Å": "A", "æ": "ae", "Æ": "AE"}))
     return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().casefold()
+
+
+def _types_of(item: dict[str, Any]) -> set[str]:
+    value = item.get("@type")
+    return {str(kind) for kind in (value if isinstance(value, list) else [value])}
 
 
 def org_numbers(text: str) -> set[str]:
@@ -57,6 +65,15 @@ def _contains_sequence(haystack_tokens: list[str], needle: list[str]) -> bool:
         return False
     n = len(needle)
     return any(haystack_tokens[i:i + n] == needle for i in range(len(haystack_tokens) - n + 1))
+
+
+def _name_match(tokens: list[str], variant: list[str]) -> bool:
+    """Name tokens in order, or reordered only within a short field ("Lyngdal Glassrekkverk" vs "Glassrekkverk Lyngdal").
+
+    A long title or footer that merely contains the words ("Storebrand - pensjon, forsikring, bank" for Storebrand Bank,
+    a chain footer listing "Egersund") is not this entity's name.
+    """
+    return _contains_sequence(tokens, variant) or (len(variant) > 1 and set(variant) <= set(tokens) and len(tokens) <= len(variant) + 2)
 
 
 def _phone_digits(value: str) -> str:
@@ -110,23 +127,23 @@ def assess(capture: SiteCapture, facts: dict[str, Any], organisation_number: str
     core = name_variants[0] if name_variants else []
     # The hostname is NOT name evidence: for a domain derived from the name it would be circular.
     strong_fields = [homepage.title, homepage.site_name]
-    for item in homepage.jsonld:
-        for key in ("name", "legalName", "alternateName"):
-            if isinstance(item.get(key), str):
-                strong_fields.append(item[key])
+    jsonld_names = [item[key] for item in homepage.jsonld for key in ("name", "legalName", "alternateName")
+                    if isinstance(item.get(key), str) and _types_of(item) & BUSINESS_TYPES]
+    # A chain or group page describes many businesses in its structured data; one of them is not the site's identity.
+    if len({fold(name) for name in jsonld_names}) <= 2:
+        strong_fields.extend(jsonld_names)
     identity_fields = strong_fields + [homepage.description, homepage.identity_text]
     for page in pages[1:]:
         identity_fields.append(page.identity_text)
     identity_token_lists = [_tokens(field) for field in identity_fields if field]
     all_tokens = _tokens(all_text[:300_000])
-    name_in_identity = any(_contains_sequence(tokens, variant) or (len(variant) > 1 and set(variant) <= set(tokens))
-                           for variant in name_variants for tokens in identity_token_lists)
+    name_in_identity = any(_name_match(tokens, variant) for variant in name_variants for tokens in identity_token_lists)
     name_in_text = any(_contains_sequence(all_tokens, variant) for variant in name_variants)
-    current_in_identity = bool(core) and any(_contains_sequence(tokens, core) or (len(core) > 1 and set(core) <= set(tokens)) for tokens in identity_token_lists)
+    current_in_identity = bool(core) and any(_name_match(tokens, core) for tokens in identity_token_lists)
     strong_token_lists = [_tokens(field) for field in strong_fields if field]
     host_label = re.sub(r"[^a-z0-9]", "", registered_domain(homepage.final_url).split(".")[0])
     host_match = bool(core) and ("".join(core) == host_label or (len("".join(core)) >= 6 and "".join(core) in host_label))
-    current_in_strong = bool(core) and any(_contains_sequence(tokens, core) or (len(core) > 1 and set(core) <= set(tokens)) for tokens in strong_token_lists)
+    current_in_strong = bool(core) and any(_name_match(tokens, core) for tokens in strong_token_lists)
     if source in DECLARED_SOURCES and host_match:
         current_in_strong = True  # an officially declared site named after the company is entity-specific
     name_in_host = bool(core) and "".join(core) == host_label

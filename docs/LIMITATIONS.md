@@ -13,9 +13,9 @@
 - **Reviews.** No permitted free review source exists. Official ratings are reported where they exist (Mattilsynet
   food-safety grades for restaurants, cafés and hotels), and official approvals for construction (DiBK) and cleaning
   (Arbeidstilsynet).
-- **News.** Dated activity comes from the verified company website (JSON-LD articles, RSS/Atom, dated news cards,
-  probed `/nyheter`, `/aktuelt`, `/feed/`) and official registry events (registration, articles, capital, role
-  changes). Independent news media are not collected: no licensed news source is available, and name-based news
+- **News.** Dated activity comes from the verified company website (RSS/Atom, WordPress posts, JSON-LD articles,
+  article pages, dated news cards) and official registry events (registration, articles, capital, role changes).
+  Website news is kept only with a real publish date from 2024-01-01 on; older posts are history, not activity. Independent news media are not collected: no licensed news source is available, and name-based news
   matching has a high wrong-company risk.
 - **JavaScript-only sites** are not rendered (no browser). Their identity text may be missing, so they end as
   `ambiguous` or `not_available` rather than risk a wrong match.

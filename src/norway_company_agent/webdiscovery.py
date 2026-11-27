@@ -52,9 +52,16 @@ def guessed_domains(name: str, historic: list[str] | None = None) -> list[str]:
     for folded in spellings:
         tokens = [token for token in folded.split() if re.fullmatch(r"[a-z0-9]+", token)]
         distinctive = [token for token in tokens if token not in GENERIC_NAME_WORDS]
-        if not tokens or not distinctive or (len(distinctive) == 1 and len(distinctive[0]) < 4):
+        # A short distinctive word is fine inside the full name ("RSV Gruppen" -> rsvgruppen.no), not on its own.
+        if not tokens or not distinctive or len("".join(tokens[:3])) < 4:
             continue
         bases = [tokens[:3]] + ([distinctive[:3]] if distinctive != tokens else [])
+        # Short brand forms: "Brannkontroll Norge AS" -> brannkontroll.no. The gate still needs the legal name plus
+        # registry contact data (or the organisation number) on the site, so a namesake's domain is not accepted.
+        if len(distinctive) > 2:
+            bases.append(distinctive[:2])
+        if len(distinctive) > 1 and len(distinctive[0]) >= 5:
+            bases.append(distinctive[:1])
         for base in bases:
             joined = "".join(base)
             if not 4 <= len(joined) <= 40:
@@ -63,7 +70,7 @@ def guessed_domains(name: str, historic: list[str] | None = None) -> list[str]:
             if len(base) > 1:
                 primary.append(f"{'-'.join(base)}.no")
             secondary.append(f"{joined}.com")
-    return list(dict.fromkeys(primary + secondary))[:8]
+    return list(dict.fromkeys(primary + secondary))[:10]
 
 
 def candidate_ladder(profile: Profile, wikidata: dict[str, Any] | None) -> list[dict[str, Any]]:
@@ -110,7 +117,7 @@ def candidate_ladder(profile: Profile, wikidata: dict[str, Any] | None) -> list[
     return candidates
 
 
-def resolve_website(profile: Profile, wikidata: dict[str, Any] | None, *, max_crawls: int = 4) -> tuple[SiteCapture | None, dict[str, Any] | None, list[dict[str, Any]]]:
+def resolve_website(profile: Profile, wikidata: dict[str, Any] | None, *, max_crawls: int = 6) -> tuple[SiteCapture | None, dict[str, Any] | None, list[dict[str, Any]]]:
     """Return (verified capture, assessment, attempts). The capture is None unless status == exact."""
     attempts: list[dict[str, Any]] = []
     crawls = 0
@@ -124,7 +131,7 @@ def resolve_website(profile: Profile, wikidata: dict[str, Any] | None, *, max_cr
             attempts.append({**candidate, "outcome": "failed", "note": "run budget exhausted"})
             break
         if candidate["source"] == "guessed_domain":
-            if guessed_checked >= 9:
+            if guessed_checked >= 12:
                 continue
             guessed_checked += 1
             if not _resolves(candidate["domain"]):

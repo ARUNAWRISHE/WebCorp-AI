@@ -27,7 +27,9 @@ from .registers import SectorRegisters
 from .site_extract import extract_site
 from .store import SnapshotStore, read_jsonl, write_jsonl_atomic
 from .synthesis import llm_synthesis, ollama_available, template_summary
+from .sitecrawl import registered_domain
 from .webdiscovery import resolve_website
+from .website import normalize_homepage
 from .wikidata import WikidataLookup
 
 SECTION_ORDER = list(SECTIONS)
@@ -55,7 +57,7 @@ class RunConfig:
     use_wikidata: bool = True
     use_history: bool = True
     use_registers: bool = True
-    max_crawls: int = 4
+    max_crawls: int = 6
     store_raw: bool = True
     extra: dict[str, Any] = field(default_factory=dict)
 
@@ -246,6 +248,22 @@ def research_company(profile: Profile, *, bulk_row: dict[str, Any] | None, wikid
     profile.modules["website"] = state
 
 
+def retract_unverified_registry_website(profile: Profile) -> None:
+    """Publish the registry's website field only when that same site passed the identity gate.
+
+    Registry entries often point at a franchise, chain, parent or managing agent (7-eleven.no for a franchisee,
+    a housing-association manager for a borettslag). Published as a website fact, that is a wrong-company claim.
+    The official_website note still says what the registry lists.
+    """
+    verified = {registered_domain(str(claim["value"])) for claim in profile.claims.values()
+                if claim["field"] == "official_website" and claim["availability"] == "available"}
+    with profile.lock:
+        for claim_id, claim in list(profile.claims.items()):
+            if claim["field"] == "registry_website" and registered_domain(normalize_homepage(str(claim["value"])) or "") not in verified:
+                del profile.claims[claim_id]
+                profile.checks.pop("registry_website", None)
+
+
 # ---- assembly ------------------------------------------------------------------------------------
 def build_envelope(profile: Profile, *, run_id: str, started_at: str, completed_at: str, terminal_status: str, runtime_ms: int) -> dict[str, Any]:
     with profile.lock:
@@ -378,6 +396,7 @@ def run(config: RunConfig) -> dict[str, Any]:
             except Exception as exc:
                 profile.error("agent", "failed", f"{type(exc).__name__}: {exc}")
             finally:
+                retract_unverified_registry_website(profile)
                 finished[org] = time.monotonic() - started
                 work.task_done()
 
@@ -399,8 +418,9 @@ def run(config: RunConfig) -> dict[str, Any]:
         for org in eligible:
             profiles[org].deadline = deadline - 20
         if ad_lane is not None and nav.status == "available":
-            # Give the ad-detail sync a bounded window (cold caches only); a warm cache finishes at once.
-            sync_limit = min(deadline - 90, time.monotonic() + 60)  # never hold the run for the background sync
+            # Cold caches only: let the ad-detail sync use spare budget, since an ad whose employer is unknown cannot be
+            # matched. A warm cache finishes at once. Keep max(240 s, 20% of budget) for jobs, registers and assembly.
+            sync_limit = deadline - max(240.0, 0.2 * budget)
             while time.monotonic() < sync_limit and ad_lane.thread.is_alive():
                 time.sleep(1.0)
             ad_lane.stop_flag.set()

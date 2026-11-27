@@ -19,7 +19,7 @@ from typing import Any
 
 from .website import assert_public_url
 
-AGENT_VERSION = "signalpost-agent/1.0"
+AGENT_VERSION = "signalpost-agent/1.1"
 USER_AGENT = "SignalpostResearchAgent/1.0 (+https://builderr.ai/signalpost; company research)"
 
 
@@ -125,6 +125,7 @@ def get(
     guard: bool = False,
     deadline: float | None = None,
     headers: dict[str, str] | None = None,
+    truncate: bool = False,
 ) -> Response:
     """GET with bounded retries. Never raises for HTTP/network errors; returns status 0 instead."""
     last: Response | None = None
@@ -151,6 +152,9 @@ def get(
                 meter.add(len(body), elapsed)
             if guard:
                 assert_public_url(final_url)
+            if len(body) > max_bytes and truncate:
+                # Large HTML (inline scripts, page builders): identity, links and dates sit in the first megabytes.
+                return Response(url, final_url, status, response_headers, body[:max_bytes], elapsed, utc_now(), None, recorder.chain)
             if len(body) > max_bytes:
                 return Response(url, final_url, status, response_headers, b"", elapsed, utc_now(), "response exceeds byte limit", recorder.chain)
             return Response(url, final_url, status, response_headers, body, elapsed, utc_now(), None, recorder.chain)

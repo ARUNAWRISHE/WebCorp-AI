@@ -8,7 +8,7 @@ adds sections, a summary and refresh metadata.
 {
   "organisation_number": "810034882",
   "run": {"run_id": "...", "started_at": "...", "completed_at": "...", "terminal_status": "completed|failed",
-          "agent_version": "signalpost-agent/1.0", "previous_run_id": "... or null"},
+          "agent_version": "signalpost-agent/1.1", "previous_run_id": "... or null"},
   "company": {"name": "...", "legal_form": "AS", "municipality": "...", "website": "https://... (only when verified)"},
   "sections": {"legal_identity": {"title": "...", "availability": "available", "available_claims": 12, "fields": {"legal_name": "available"}}, "...": {}},
   "summary": {"method": "deterministic_template_v1 | local_llm_validated:<model>",

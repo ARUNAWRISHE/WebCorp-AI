@@ -19,13 +19,15 @@ from .website import _social_links, normalize_homepage
 _extract = tldextract.TLDExtract(suffix_list_urls=())  # bundled public-suffix snapshot; no network
 
 PAGE_GROUPS: dict[str, tuple[str, ...]] = {
-    "identity": ("om-oss", "om_oss", "omoss", "about", "kontakt", "contact", "personvern", "privacy", "vilkar", "vilkår",
+    "identity": ("om-oss", "om_oss", "omoss", "about", "kontakt", "contact", "personvern", "personvernerklaering", "privacy", "vilkar", "vilkår",
                  "salgsbetingelser", "kjopsbetingelser", "kjøpsbetingelser", "terms", "impressum", "firma", "selskapet"),
-    "careers": ("karriere", "ledige-stillinger", "stillinger", "jobb", "career", "jobs", "rekruttering", "work-with-us", "jobbe-hos-oss"),
-    "news": ("nyheter", "aktuelt", "news", "presse", "press", "blogg", "blog", "artikler", "nytt"),
-    "team": ("ledelse", "ansatte", "vare-ansatte", "våre-ansatte", "team", "people", "management", "styret", "medarbeidere"),
+    "careers": ("karriere", "ledige-stillinger", "stillinger", "jobb", "career", "careers", "jobs", "rekruttering", "work-with-us", "jobbe-hos-oss"),
+    "news": ("nyheter", "aktuelt", "news", "newsroom", "presse", "pressemeldinger", "press", "blogg", "blog", "artikler", "nytt"),
+    "team": ("ledelse", "ansatte", "vare-ansatte", "våre-ansatte", "team", "teamet", "people", "management", "styret", "medarbeidere"),
 }
-GROUP_LIMITS = {"identity": 2, "careers": 1, "news": 1, "team": 1}
+# Whole-word match: "stillinger" must not match "innstillinger" (settings), "jobb" not "vi jobber med", "nytt" not "nyttig".
+_TERM_PATTERNS = {group: [re.compile(rf"(?<![a-z0-9æøå]){re.escape(term)}(?![a-z0-9æøå])") for term in terms] for group, terms in PAGE_GROUPS.items()}
+GROUP_LIMITS = {"identity": 2, "careers": 1, "news": 2, "team": 1}
 FEED_TYPES = ("application/rss+xml", "application/atom+xml")
 
 
@@ -45,6 +47,7 @@ class Page:
     links: list[tuple[str, str]] = field(default_factory=list)
     social_links: list[dict[str, str]] = field(default_factory=list)
     feed_urls: list[str] = field(default_factory=list)
+    api_root: str = ""
     html: str = ""
 
 
@@ -108,7 +111,11 @@ def parse_page(kind: str, response: Response) -> Page:
     for link in soup.select("link[rel]"):
         rel = " ".join(link.get("rel") or []).casefold()
         if "alternate" in rel and str(link.get("type") or "").casefold() in FEED_TYPES and link.get("href"):
-            page.feed_urls.append(urllib.parse.urljoin(page.final_url, str(link["href"])))
+            feed = urllib.parse.urljoin(page.final_url, str(link["href"]))
+            if "comments" not in feed.casefold():
+                page.feed_urls.append(feed)
+        elif "https://api.w.org/" in rel and link.get("href"):
+            page.api_root = urllib.parse.urljoin(page.final_url, str(link["href"]))
     page.social_links = _social_links(page.final_url, soup)
     for anchor in soup.select("a[href]"):
         href = str(anchor.get("href") or "").strip()
@@ -136,10 +143,10 @@ def _classify_links(page: Page, base_domain: str) -> dict[str, list[str]]:
         clean = urllib.parse.urlunparse((parsed.scheme, parsed.netloc, parsed.path or "/", "", "", ""))
         if clean.rstrip("/") == page.final_url.split("?")[0].rstrip("/") or re.search(r"\.(pdf|jpe?g|png|gif|zip|docx?|xlsx?)$", parsed.path, re.I):
             continue
-        haystack = (urllib.parse.unquote(parsed.path) + " " + text).casefold()
-        for group, terms in PAGE_GROUPS.items():
-            for rank, term in enumerate(terms):
-                if term in haystack:
+        haystack = (urllib.parse.unquote(parsed.path) + " " + (text if len(text) <= 40 else "")).casefold()
+        for group, patterns in _TERM_PATTERNS.items():
+            for rank, pattern in enumerate(patterns):
+                if pattern.search(haystack):
                     depth = parsed.path.strip("/").count("/")
                     score = rank * 10 + depth
                     found[group][clean] = min(score, found[group].get(clean, score))
@@ -160,7 +167,7 @@ def fetch_html(profile: Profile, url: str, *, timeout: float = 10.0, max_bytes: 
     if verdict == "disallowed":
         return None, "blocked:" + note
     response = get(url, meter=profile.meter, accept="text/html,application/xhtml+xml;q=0.9,*/*;q=0.5", timeout=timeout,
-                   max_bytes=max_bytes, attempts=1, guard=True, deadline=profile.deadline)
+                   max_bytes=max_bytes, attempts=1, guard=True, deadline=profile.deadline, truncate=True)
     if response.status == -1:
         return response, "blocked:" + (response.error or "blocked")
     if response.status in {404, 410}:
@@ -187,7 +194,9 @@ def crawl_site(profile: Profile, url: str, *, max_pages: int = 6, site_budget: f
     supplied_scheme = bool(re.match(r"^https?://", str(url or "").strip(), re.I))
     try:
         response, outcome = fetch_html(profile, normalized)
-        if outcome != "available" and not supplied_scheme and normalized.startswith("https://"):
+        # Plain-HTTP fallback: also for a candidate built with https:// when HTTPS itself fails (port 443 closed,
+        # broken TLS), which is common on small Norwegian sites.
+        if outcome != "available" and normalized.startswith("https://") and (not supplied_scheme or outcome.startswith("failed")):
             fallback = "http://" + normalized.removeprefix("https://")
             response2, outcome2 = fetch_html(profile, fallback)
             if outcome2 == "available":
@@ -198,6 +207,8 @@ def crawl_site(profile: Profile, url: str, *, max_pages: int = 6, site_budget: f
             host = parsed.hostname or ""
             toggled = host[4:] if host.startswith("www.") else "www." + host
             response3, outcome3 = fetch_html(profile, urllib.parse.urlunparse(("https", toggled, parsed.path or "/", "", "", "")))
+            if outcome3.startswith("failed"):
+                response3, outcome3 = fetch_html(profile, urllib.parse.urlunparse(("http", toggled, parsed.path or "/", "", "", "")))
             if outcome3 == "available":
                 response, outcome = response3, outcome3
         capture.attempted.append({"url": normalized, "outcome": outcome})
@@ -222,9 +233,10 @@ def crawl_site(profile: Profile, url: str, *, max_pages: int = 6, site_budget: f
             capture.attempted.append({"url": link, "outcome": page_outcome})
             if page_outcome == "available" and page_response is not None and registered_domain(page_response.final_url) == base:
                 capture.pages.append(parse_page(kind, page_response))
-        feeds = [feed for page in capture.pages for feed in page.feed_urls if registered_domain(feed) == base]
-        if feeds and time.monotonic() - started <= site_budget:
-            feed_url = feeds[0]
+        feeds = list(dict.fromkeys(feed for page in capture.pages for feed in page.feed_urls if registered_domain(feed) == base))
+        for feed_url in feeds[:2]:
+            if time.monotonic() - started > site_budget:
+                break
             verdict, _ = robots_allowed(feed_url, meter=profile.meter, deadline=profile.deadline)
             if verdict == "allowed":
                 feed_response = get(feed_url, meter=profile.meter, accept="application/rss+xml,application/atom+xml,application/xml,text/xml", timeout=10,
@@ -239,7 +251,7 @@ def crawl_site(profile: Profile, url: str, *, max_pages: int = 6, site_budget: f
 
 IDENTITY_PROBES = ("/kontakt", "/kontakt-oss", "/om-oss", "/personvern", "/personvernerklaering", "/contact", "/about", "/om")
 NEWS_PROBES = ("/nyheter", "/aktuelt", "/news", "/presse", "/blogg", "/artikler")
-FEED_PROBES = ("/feed/", "/rss", "/nyheter/feed/")
+FEED_PROBES = ("/feed/", "/rss", "/rss.xml", "/feed.xml", "/atom.xml", "/nyheter/feed/", "/blog/feed/", "/nyheter/rss")
 CAREERS_PROBES = ("/karriere", "/ledige-stillinger", "/jobb", "/jobbe-hos-oss", "/careers", "/jobs")
 
 
@@ -283,6 +295,69 @@ def probe_paths(profile: Profile, capture: SiteCapture, paths: tuple[str, ...], 
             seen.add(final)
             capture.pages.append(parse_page(kind, response))
             added += 1
+    except BudgetExceeded:
+        pass
+    return added
+
+
+def fetch_wp_posts(profile: Profile, capture: SiteCapture) -> bool:
+    """WordPress sites publish post titles, links and publish dates at their REST root (advertised in the page head)."""
+    homepage = capture.homepage
+    if homepage is None or any(page.kind == "wp_api" for page in capture.pages):
+        return False
+    root = homepage.api_root or (urllib.parse.urljoin(homepage.final_url, "/wp-json/") if "/wp-content/" in homepage.html else "")
+    if not root or registered_domain(root) != registered_domain(homepage.final_url):
+        return False
+    if "rest_route=" in root:
+        url = root.split("?")[0] + "?rest_route=/wp/v2/posts&per_page=20&_fields=date_gmt,link,title"
+    else:
+        url = root.rstrip("/") + "/wp/v2/posts?per_page=20&_fields=date_gmt,link,title"
+    try:
+        if robots_allowed(url, meter=profile.meter, deadline=profile.deadline)[0] != "allowed":
+            return False
+        response = get(url, meter=profile.meter, accept="application/json", timeout=8, max_bytes=1_000_000, attempts=1, guard=True, deadline=profile.deadline)
+    except BudgetExceeded:
+        return False
+    if not response.ok or registered_domain(response.final_url) != registered_domain(homepage.final_url) or not response.body.lstrip().startswith(b"["):
+        return False
+    capture.pages.append(Page(kind="wp_api", url=url, final_url=response.final_url, response=response, html=response.text()[:1_000_000]))
+    return True
+
+
+def fetch_articles(profile: Profile, capture: SiteCapture, *, limit: int = 6, budget: float = 20.0) -> int:
+    """Open article pages linked from a news listing; their own metadata carries the publish date."""
+    homepage = capture.homepage
+    if homepage is None:
+        return 0
+    base = registered_domain(homepage.final_url)
+    seen = {page.final_url.split("?")[0].rstrip("/").casefold() for page in capture.pages}
+    links: list[str] = []
+    for page in capture.pages:
+        if page.kind != "news":
+            continue
+        listing = urllib.parse.urlparse(page.final_url).path.rstrip("/").casefold()
+        for url, text in page.links:
+            parsed = urllib.parse.urlparse(url)
+            path = parsed.path.rstrip("/").casefold()
+            clean = urllib.parse.urlunparse((parsed.scheme, parsed.netloc, parsed.path, "", "", ""))
+            if parsed.scheme not in {"http", "https"} or registered_domain(url) != base or clean.rstrip("/").casefold() in seen or len(text) < 12:
+                continue
+            if not (listing and path.startswith(listing + "/")) and not re.search(r"/20\d\d/", path):
+                continue
+            if re.search(r"/(page|side|category|kategori|tag|author)/|\.(pdf|jpe?g|png)$", path):
+                continue
+            seen.add(clean.rstrip("/").casefold())
+            links.append(clean)
+    added, started = 0, time.monotonic()
+    try:
+        for url in links:
+            if added >= limit or time.monotonic() - started > budget:
+                break
+            response, outcome = fetch_html(profile, url, timeout=8, max_bytes=1_500_000)
+            capture.attempted.append({"url": url, "outcome": outcome, "article": True})
+            if outcome == "available" and response is not None and registered_domain(response.final_url) == base:
+                capture.pages.append(parse_page("article", response))
+                added += 1
     except BudgetExceeded:
         pass
     return added

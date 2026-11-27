@@ -261,6 +261,44 @@ def _previews(envelope: dict[str, Any], by: dict[str, list[dict[str, Any]]]) -> 
     return previews
 
 
+def _key_facts(by: dict[str, list[dict[str, Any]]], accounts: dict[str, Any]) -> list[list[str]]:
+    """At-a-glance ledger: [label, value, detail, section, link]. Each tile opens its section's sources."""
+    facts: list[list[str]] = []
+    row = (accounts.get("rows") or [None])[0]
+    scope = "group" if accounts.get("scope") == "group" else "company"
+    if row:
+        # Non-breaking spaces keep "NOK 790.4 m" on one line in a narrow tile.
+        facts.append(["Revenue", f"NOK {row[2]}".replace(" ", " ") if row[2] != "—" else "Not reported", f"{row[0]} {scope} accounts", "financials", ""])
+        facts.append(["Annual result", f"NOK {row[3]}".replace(" ", " ") if row[3] != "—" else "Not reported", f"{row[0]} {scope} accounts", "financials", ""])
+    else:
+        facts.append(["Revenue", "Not available", "No filed accounts found", "financials", ""])
+    employees = _first(by, "registered_employees")
+    facts.append(["Employees", str(employees["value"]) if employees else "Not registered", "Enhetsregisteret", "legal_identity", ""])
+    roles = by.get("role", [])
+    leader = next((c for c in roles if (c["value"] or {}).get("role_code") == "DAGL"), None) or next((c for c in roles if (c["value"] or {}).get("role_code") == "LEDE"), None)
+    if leader:
+        title = "Managing director" if leader["value"].get("role_code") == "DAGL" else "Chair of the board"
+        facts.append([title, str(leader["value"].get("name") or ""), "Official role register", "leadership", ""])
+    site = _first(by, "official_website")
+    if site:
+        url = str(site["value"])
+        facts.append(["Website", url.split("//", 1)[-1].removeprefix("www.").rstrip("/"), "Verified as this company's own site", "web_presence", url])
+    else:
+        facts.append(["Website", "Not verified", "No site could be tied to this company", "web_presence", ""])
+    jobs = len(by.get("job_posting", []))
+    facts.append(["Open jobs", str(jobs) if jobs else "None found", "NAV job feed and company site", "hiring", ""])
+    news = sorted(by.get("news_item", []), key=lambda claim: str(claim.get("effective_at") or ""), reverse=True)
+    if news:
+        value = news[0]["value"] or {}
+        facts.append(["Latest news", str(value.get("date") or ""), str(value.get("title") or "")[:90], "activity", str(value.get("url") or "")])
+    else:
+        facts.append(["Latest news", "None found", "Company website news and feeds", "activity", ""])
+    names = {"linkedin": "LinkedIn", "youtube": "YouTube", "tiktok": "TikTok", "x": "X", "facebook": "Facebook", "instagram": "Instagram"}
+    platforms = sorted({names.get(str((claim["value"] or {}).get("platform") or ""), "") for claim in by.get("social_profile", [])} - {""})
+    facts.append(["Social profiles", str(len(platforms)) if platforms else "None found", ", ".join(platforms) or "Linked from the verified website", "web_presence", ""])
+    return facts
+
+
 def view_model(envelope: dict[str, Any]) -> dict[str, Any]:
     evidence = {item["id"]: item for item in envelope.get("evidence", [])}
     ev_index: dict[str, int] = {}
@@ -294,6 +332,7 @@ def view_model(envelope: dict[str, Any]) -> dict[str, Any]:
     summary = envelope.get("summary") or {}
     readable = {item.get("change_id"): item.get("text") for item in summary.get("changes") or []}
     purpose = _first(by, "business_purpose")
+    accounts = _accounts_table(envelope.get("claims", []))
     return {
         "o": envelope["organisation_number"], "n": company.get("name") or envelope["organisation_number"], "f": company.get("legal_form") or "",
         "fd": company.get("legal_form_description") or company.get("legal_form") or "",
@@ -304,7 +343,7 @@ def view_model(envelope: dict[str, Any]) -> dict[str, Any]:
         "wp": str(purpose["value"])[:320] if purpose else "",
         "sum": " ".join(item["text"] for item in summary.get("sentences") or [] if not item.get("generated")) or summary.get("text") or "",
         "sm": summary.get("method") or "", "chg": summary.get("changes_text") or "", "unk": summary.get("unknowns_text") or "",
-        "cl": claims, "ev": ev_rows, "ec": [evidenced, len(available)], "sp": _previews(envelope, by), "ac": _accounts_table(envelope.get("claims", [])),
+        "cl": claims, "ev": ev_rows, "ec": [evidenced, len(available)], "sp": _previews(envelope, by), "ac": accounts, "kf": _key_facts(by, accounts),
         "ch": [[item["type"], readable.get(item["id"], item["key"]), json.dumps(item.get("old_value"), ensure_ascii=False)[:160], json.dumps(item.get("new_value"), ensure_ascii=False)[:160], item.get("material")]
                for item in envelope.get("changes", [])],
         "rq": (envelope.get("operations") or {}).get("requests"),

@@ -53,3 +53,22 @@ gap. Each fix comes with a regression test in `tests/test_agent.py`.
   "borettslag" → housing cooperative, and "may" kept for purpose clauses. The remaining issue was broad English NACE
   division labels leaking into the paraphrase ("land transport and transport via pipelines" for road haulage), so
   English division labels were removed from the LLM input.
+
+## Round 3 (after the 500-company board: recall 27%, precision 85.4%, wrong-company facts)
+
+Development set: the 100 companies of Builderr's public sample (website-rich). Smoke 100 was used only to confirm.
+
+- **Wrong-company.** The registry website field was published for franchise and managing-agent sites (`7-eleven.no`,
+  `tnbbl.no`); it is now published only when that site passed the gate. Two new short-name domain guesses exposed a
+  gate weakness: a legal name matched as scattered words (`storebrand.no` for Storebrand Bank ASA) and a chain's
+  per-location structured data (`dolly.no` for one franchise). Both are rejected now, with regression tests.
+- **Precision.** News limited to publish dates from 2024 on, one item per URL, no Atom `<updated>` dates, no author or
+  tag links; "Powered by" and cookie-banner descriptions and CMS brand names dropped; ATS listing links are not postings.
+- **Recall.** Up to two feeds per site, more feed paths, WordPress posts, article pages for dates, two news pages,
+  truncation instead of rejection for pages over 2 MB, plain-HTTP fallback when HTTPS fails, more name-derived domains.
+- **Jobs.** A cold run with the October seed cache knew the employer of only 1,805 of 9,425 active NAV ads, because the
+  detail sync stopped 60 s after the companies finished. The sync now uses spare run budget (keeping max(240 s, 20%)
+  for the rest of the run), and the declared seed cache was rebuilt on 2026-11-27 (9,425 active ads, employer known
+  for all).
+- **Effect on the development set:** verified websites 68 → 71, companies with 2024+ news 21 → 27 (news items
+  180 → 315), companies with social profiles 38 → 41. Every changed website was checked by hand.

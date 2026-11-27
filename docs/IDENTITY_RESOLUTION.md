@@ -40,8 +40,14 @@ Rules that prevent known wrong-company traps (each has a regression test):
 - **Former names and role-holder names alone never qualify** a discovered domain. They often point to a successor
   or sister company run by the same person.
 - **Group, brand and franchise sites:** a declared site that does not present this entity as its own title or brand
-  (e.g. `7-eleven.no` for a franchisee) is reported as `registry_website` (what the registry says) with
-  `official_website: ambiguous`. Its social profiles, news and jobs are not attributed.
+  (e.g. `7-eleven.no` for a franchisee) gives `official_website: ambiguous`, and its social profiles, news and jobs are
+  not attributed. The registry's website field is published as `registry_website` only when that same site passed the
+  gate; otherwise the `official_website` note says what the registry lists.
+- **The name must appear as the name.** Name tokens count in order, or reordered only inside a short field. A long
+  title or footer that merely contains the words ("Storebrand - pensjon, forsikring, bank" for Storebrand Bank ASA)
+  does not count.
+- **Chain pages:** structured data that describes several businesses (every restaurant of a chain) does not make one
+  of them the site's identity. A chain site listing a franchisee's address is not that franchisee's website.
 - Placeholder org numbers (`123456789` etc.) are ignored.
 
 ## Facts that depend on the website
@@ -50,6 +56,8 @@ Only after the site passes the gate *and* is entity-specific:
 - social profile links on the site or in its JSON-LD `sameAs`, kept only when the handle matches the legal name,
   brand or domain label (this filters out agency credits and platform widgets);
 - careers page, JobPosting JSON-LD and job links to known applicant-tracking systems;
-- dated news: JSON-LD articles, RSS/Atom, `<time>`-dated cards, `article:published_time`, and probed
-  `/nyheter`, `/aktuelt` and `/feed/`;
+- dated news published since 2024-01-01: RSS/Atom feeds (publish date only, never `<updated>`), WordPress posts
+  from the site's REST root, JSON-LD articles, `article:published_time` on article pages opened from the news listing,
+  `<time>`-dated cards and probed `/nyheter`, `/aktuelt`, `/feed/`. One item per article URL; author, tag and category
+  links are not articles;
 - role holders named on the site are added as corroborating evidence to the official role claim.

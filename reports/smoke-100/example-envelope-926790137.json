@@ -1,11 +1,11 @@
 {
   "organisation_number": "926790137",
   "run": {
-    "run_id": "smoke-100-final",
-    "started_at": "2026-10-08T16:12:31Z",
-    "completed_at": "2026-10-08T16:18:50Z",
+    "run_id": "smoke-100-final-v2",
+    "started_at": "2026-11-27T18:35:31Z",
+    "completed_at": "2026-11-27T18:38:49Z",
     "terminal_status": "completed",
-    "agent_version": "signalpost-agent/1.0"
+    "agent_version": "signalpost-agent/1.1"
   },
   "company": {
     "name": "MUSIKK I INNLANDET AS",
@@ -78,7 +78,7 @@
     "activity": {
       "title": "Dated public activity",
       "availability": "available",
-      "available_claims": 25,
+      "available_claims": 35,
       "fields": {
         "news_item": "available",
         "registry_event": "available"
@@ -142,9 +142,9 @@
         ]
       },
       {
-        "text": "The registry lists 10 employees.",
+        "text": "The registry lists 15 employees.",
         "claim_ids": [
-          "cl-e0445b66a3c27c86ec05"
+          "cl-4e7f55b68a8012ffa4da"
         ]
       },
       {
@@ -157,13 +157,13 @@
       {
         "text": "It has 1 registered workplace(s) in Gjøvik.",
         "claim_ids": [
-          "cl-c8c19b4790119141a556"
+          "cl-6023c605dcecb09c1178"
         ]
       },
       {
-        "text": "Most recent dated company news: \"Kronikk: Forsvarets gløymde frontlinje\" (2026-09-07).",
+        "text": "Most recent dated company news: \"Kronikk: Ansvarleg kulturpolitikk?\" (2026-11-02).",
         "claim_ids": [
-          "cl-b831a75887e62f89c623"
+          "cl-7f2a6881453c885510c3"
         ]
       },
       {
@@ -175,7 +175,7 @@
         ]
       }
     ],
-    "text": "MUSIKK I INNLANDET AS is a private limited company (AS), registered in Gjøvik, founded 2021-01-28. According to Enhetsregisteret, its main registered industry is utøvende kunstnerisk virksomhet og underholdningsvirksomhet innenfor musikk (NACE 90.201; division: Creative, arts and entertainment activities); its registered activity reads: \"Utvikle, produsere og formidle musikk på profesjonelt nivå i samarbeid med aktører i hele Innlandet fylke, nasjonalt og internasjonalt.\". Its verified official website is https://musikkinnlandet.no/. The website describes the business as: \"Lurer du på hva som skjer i Hamar, Lillehammer, Gjøvik og Innlandet? Finn konserter og unike musikkopplevelser med Musikk i Innlandet.\" (company-reported). In its latest normalised company accounts (period ending 2025-12-31) it reported revenue NOK 17.4 million, operating result NOK 4 thousand, annual result NOK 0, equity NOK 1.0 million. Revenue was down 3% from NOK 18.0 million in the period ending 2024-12-31. The registry lists 10 employees. Registered leadership: Daglig leder: Solbjørg Tveiten; Styrets leder: Even Aleksander Hagen. It has 1 registered workplace(s) in Gjøvik. Most recent dated company news: \"Kronikk: Forsvarets gløymde frontlinje\" (2026-09-07). Company-linked profiles: facebook, instagram, linkedin.",
+    "text": "MUSIKK I INNLANDET AS is a private limited company (AS), registered in Gjøvik, founded 2021-01-28. According to Enhetsregisteret, its main registered industry is utøvende kunstnerisk virksomhet og underholdningsvirksomhet innenfor musikk (NACE 90.201; division: Creative, arts and entertainment activities); its registered activity reads: \"Utvikle, produsere og formidle musikk på profesjonelt nivå i samarbeid med aktører i hele Innlandet fylke, nasjonalt og internasjonalt.\". Its verified official website is https://musikkinnlandet.no/. The website describes the business as: \"Lurer du på hva som skjer i Hamar, Lillehammer, Gjøvik og Innlandet? Finn konserter og unike musikkopplevelser med Musikk i Innlandet.\" (company-reported). In its latest normalised company accounts (period ending 2025-12-31) it reported revenue NOK 17.4 million, operating result NOK 4 thousand, annual result NOK 0, equity NOK 1.0 million. Revenue was down 3% from NOK 18.0 million in the period ending 2024-12-31. The registry lists 15 employees. Registered leadership: Daglig leder: Solbjørg Tveiten; Styrets leder: Even Aleksander Hagen. It has 1 registered workplace(s) in Gjøvik. Most recent dated company news: \"Kronikk: Ansvarleg kulturpolitikk?\" (2026-11-02). Company-linked profiles: facebook, instagram, linkedin.",
     "changes_text": null,
     "changes": [],
     "unknowns": [
@@ -201,13 +201,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-ebf29636517f7945a2c8",
@@ -218,13 +218,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-e481d665b0e5bdb978df",
@@ -235,14 +235,14 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": null,
       "registration_date": "2021-03-15",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-5572196b881eced1b031",
@@ -257,13 +257,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-3d2ced49e5fcdc617a07",
@@ -277,13 +277,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-d6b1ceece24054ea1385",
@@ -299,13 +299,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": "2021-03-15",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-a2e9c565646720bb4f88",
@@ -316,30 +316,30 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
-      "id": "cl-e0445b66a3c27c86ec05",
+      "id": "cl-4e7f55b68a8012ffa4da",
       "field": "registered_employees",
       "section": "legal_identity",
       "key": "registry",
-      "value": 10,
+      "value": 15,
       "availability": "available",
       "confidence": 0.97,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
-      "effective_at": "2025-06-11",
+      "effective_at": "2026-11-11",
       "note": "Employee count registered in Enhetsregisteret (sourced from the NAV employer register).",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-5954486a6e309cb763bb",
@@ -357,13 +357,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-db5c4094c29c85905bac",
@@ -391,8 +391,8 @@
       },
       "effective_at": "2023-12-31",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-65d88b3ce3c435d23040",
@@ -420,8 +420,8 @@
       },
       "effective_at": "2024-12-31",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-b0456c0c651077fd7375",
@@ -449,8 +449,8 @@
       },
       "effective_at": "2025-12-31",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-69337e94c25613dbd4d2",
@@ -472,8 +472,8 @@
       "metric": "annual_result",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-67c56b497072d5b6061d",
@@ -495,8 +495,8 @@
       "metric": "cash_and_bank",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-ef23b730c20fa5953036",
@@ -518,8 +518,8 @@
       "metric": "equity",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-1bc5d402d85c66706746",
@@ -541,8 +541,8 @@
       "metric": "net_financial_items",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-5a8895d0b707c0ad40dd",
@@ -564,8 +564,8 @@
       "metric": "operating_expenses",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-53bc09dd9d7a37c76a1a",
@@ -587,8 +587,8 @@
       "metric": "operating_result",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-9893c971c7c6b19ea23d",
@@ -610,8 +610,8 @@
       "metric": "payroll_expenses",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-c351ca9db51b6ae9c24d",
@@ -633,8 +633,8 @@
       "metric": "profit_before_tax",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-64b6cc1e6200f4908300",
@@ -656,8 +656,8 @@
       "metric": "revenue",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-dce1e5ceba9d25096dde",
@@ -679,8 +679,8 @@
       "metric": "total_assets",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-7be475af55c853782300",
@@ -702,8 +702,8 @@
       "metric": "total_debt",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-d20de461cb8f0745f13f",
@@ -725,8 +725,8 @@
       "metric": "annual_result",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-5e45c27439f0d489b25b",
@@ -748,8 +748,8 @@
       "metric": "cash_and_bank",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-1e516b9eb5d52571f413",
@@ -771,8 +771,8 @@
       "metric": "equity",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-1831ac87da568f7bbd82",
@@ -794,8 +794,8 @@
       "metric": "net_financial_items",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-0cd52f0a1ec81ae62acc",
@@ -817,8 +817,8 @@
       "metric": "operating_expenses",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-5b36048f912e4784197f",
@@ -840,8 +840,8 @@
       "metric": "operating_result",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-3908d345317bfec7b06a",
@@ -863,8 +863,8 @@
       "metric": "payroll_expenses",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-3b705c1dcf323893c35b",
@@ -886,8 +886,8 @@
       "metric": "profit_before_tax",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-faefcf66d8e4673fdd2e",
@@ -909,8 +909,8 @@
       "metric": "revenue",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-fbab3062961f745e85ec",
@@ -932,8 +932,8 @@
       "metric": "total_assets",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-7bec7249dcac69be4d11",
@@ -955,8 +955,8 @@
       "metric": "total_debt",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-7e790e3155753566f701",
@@ -978,8 +978,8 @@
       "metric": "annual_result",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-46d1fb5cb30adfc272f3",
@@ -1001,8 +1001,8 @@
       "metric": "cash_and_bank",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-fa2c0047ecc279aaeb19",
@@ -1024,8 +1024,8 @@
       "metric": "equity",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-4fe1227666ec1f41251d",
@@ -1047,8 +1047,8 @@
       "metric": "net_financial_items",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-2cc4d82715475a8e172b",
@@ -1070,8 +1070,8 @@
       "metric": "operating_expenses",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-106bebe84ba3e3d5afec",
@@ -1093,8 +1093,8 @@
       "metric": "operating_result",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-ed4f2e7c9ceff07b843a",
@@ -1116,8 +1116,8 @@
       "metric": "payroll_expenses",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-49766157065655b6335f",
@@ -1139,8 +1139,8 @@
       "metric": "revenue",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-6a8ad44e02f1a754c3ba",
@@ -1162,8 +1162,8 @@
       "metric": "total_assets",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-910dfa14f31bb61b7c43",
@@ -1185,8 +1185,8 @@
       "metric": "total_debt",
       "scope": "company",
       "unit": "NOK",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-91c395d171acb315f1c5",
@@ -1234,8 +1234,8 @@
       "reporting_period": null,
       "effective_at": "2025",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-d13ffa8b07a76602df93",
@@ -1252,15 +1252,15 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-5c81feddb4736c5a4fa7",
-        "ev-80b160f041d2ac83ae39"
+        "ev-b85956b5713f2c182f96",
+        "ev-d61ec620329c8369bf3c"
       ],
       "reporting_period": null,
       "effective_at": "2022-02-24",
       "note": null,
       "corroborated_on_website": true,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-e24e9553fb8776e0d34a",
@@ -1277,15 +1277,15 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-028b942ea1cd2b7d6375",
-        "ev-80b160f041d2ac83ae39"
+        "ev-49b2644707f72c981f7b",
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
       "effective_at": "2025-11-10",
       "note": null,
       "corroborated_on_website": true,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-5b4d051cd864a0e882fa",
@@ -1302,15 +1302,15 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39",
-        "ev-af1f5f32f3cbacde2e31"
+        "ev-b85956b5713f2c182f96",
+        "ev-fb4aa8bddd37df4c8bec"
       ],
       "reporting_period": null,
       "effective_at": "2025-11-10",
       "note": null,
       "corroborated_on_website": true,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-bdfee6419c29d0d4f8f9",
@@ -1327,13 +1327,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39"
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
       "effective_at": "2025-11-10",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-53d6142abbe730158089",
@@ -1350,15 +1350,15 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39",
-        "ev-8bdc8c485162be5030f0"
+        "ev-806f7029ad9fbc51cade",
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
       "effective_at": "2025-11-10",
       "note": null,
       "corroborated_on_website": true,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-9918e9991634e69a3696",
@@ -1375,39 +1375,39 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-60228442b99f863fef5c",
-        "ev-80b160f041d2ac83ae39"
+        "ev-9a9d77a1048d3516925a",
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
       "effective_at": "2025-11-10",
       "note": null,
       "corroborated_on_website": true,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
-      "id": "cl-dcfe14c0211de904beb2",
+      "id": "cl-b968309387a16ceb4512",
       "field": "role",
       "section": "leadership",
-      "key": "REGN:STANGE REGNSKAP AS",
+      "key": "REGN:LYKKETALL AS",
       "value": {
         "role": "Regnskapsfører",
         "role_code": "REGN",
         "group": "Regnskapsfører",
-        "name": "STANGE REGNSKAP AS",
+        "name": "LYKKETALL AS",
         "holder_type": "organisation",
-        "organisation_number": "987433574"
+        "organisation_number": "925856649"
       },
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39"
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
-      "effective_at": "2024-03-12",
+      "effective_at": "2026-10-27",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-90d09ea632ab9dbcb3e4",
@@ -1425,13 +1425,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39"
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
       "effective_at": "2026-03-03",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-2478def4a12d707d19f9",
@@ -1448,13 +1448,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39"
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
       "effective_at": "2025-11-10",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-c3d3f28300655b833b34",
@@ -1471,16 +1471,16 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39"
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
       "effective_at": "2025-11-10",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
-      "id": "cl-c8c19b4790119141a556",
+      "id": "cl-6023c605dcecb09c1178",
       "field": "registered_workplace",
       "section": "workplaces",
       "key": "926826182",
@@ -1500,20 +1500,20 @@
           "code": "90.201",
           "description": "Utøvende kunstnerisk virksomhet og underholdningsvirksomhet innenfor musikk"
         },
-        "registered_employees": 10,
+        "registered_employees": 15,
         "established": "2021-04-01",
         "website": null
       },
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-8a56ddf92c5f2b058d65"
+        "ev-c1a3f52647f980ac24f4"
       ],
       "reporting_period": null,
       "effective_at": "2021-04-01",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-442373c21f56ba6e6206",
@@ -1524,7 +1524,7 @@
       "availability": "available",
       "confidence": 1.0,
       "evidence_ids": [
-        "ev-df6c58d6079a381ffed8"
+        "ev-2e30ce7afdb9b742c32d"
       ],
       "reporting_period": null,
       "effective_at": null,
@@ -1537,8 +1537,8 @@
         "registered street address appears on site",
         "registered role holder appears on site (DAGL)"
       ],
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-91ba7fc38da4ff948401",
@@ -1552,14 +1552,14 @@
       "availability": "available",
       "confidence": 0.9,
       "evidence_ids": [
-        "ev-5ff006910cd94eda4595",
-        "ev-df6c58d6079a381ffed8"
+        "ev-2e30ce7afdb9b742c32d",
+        "ev-5fce6a07a617255327e1"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": "Profile linked from the verified company website; handle matches the company name or domain.",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-8d0ef580f4c17eb79427",
@@ -1573,14 +1573,14 @@
       "availability": "available",
       "confidence": 0.9,
       "evidence_ids": [
-        "ev-d4a966e339a100c14299",
-        "ev-df6c58d6079a381ffed8"
+        "ev-159f574a41fc7f4b2ee0",
+        "ev-2e30ce7afdb9b742c32d"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": "Profile linked from the verified company website; handle matches the company name or domain.",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-9c2b90813f4cd38bc3cf",
@@ -1594,14 +1594,14 @@
       "availability": "available",
       "confidence": 0.9,
       "evidence_ids": [
-        "ev-3c9cf6a80fa8ac9dd875",
-        "ev-df6c58d6079a381ffed8"
+        "ev-2e30ce7afdb9b742c32d",
+        "ev-5d6fc1b3d49a92ec4116"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": "Profile linked from the verified company website; handle matches the company name or domain.",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-eee0732b5b7cddc35cbf",
@@ -1612,13 +1612,13 @@
       "availability": "available",
       "confidence": 0.9,
       "evidence_ids": [
-        "ev-df6c58d6079a381ffed8"
+        "ev-2e30ce7afdb9b742c32d"
       ],
       "reporting_period": null,
       "effective_at": null,
       "note": "Company-reported description (not independently verified).",
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-0115a738fa6379bef974",
@@ -1631,7 +1631,7 @@
       "evidence_ids": [],
       "reporting_period": null,
       "effective_at": null,
-      "note": "No careers page or job postings found on the verified website.; No active NAV Arbeidsplassen job ad lists this company, or one of its registered workplaces, as the employer. The employer could be read for 9,496 of 9,838 active ads in this run."
+      "note": "No careers page or job postings found on the verified website.; No active NAV Arbeidsplassen job ad lists this company, or one of its registered workplaces, as the employer."
     },
     {
       "id": "cl-e6c0b52b163218a60fe1",
@@ -1647,35 +1647,145 @@
       "availability": "available",
       "confidence": 0.85,
       "evidence_ids": [
-        "ev-00aa751d018b8ffb14c6"
+        "ev-89ece2866d2a9a180913"
       ],
       "reporting_period": null,
       "effective_at": "2026-02-06",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
-      "id": "cl-b831a75887e62f89c623",
+      "id": "cl-68313e170178948e5acf",
       "field": "news_item",
       "section": "activity",
-      "key": "https://musikkinnlandet.no/innblikk/kronikk-forsvarets-gloymde-frontlinje-2/#Kronikk: Forsvarets gløymde frontlinje",
+      "key": "https://musikkinnlandet.no/innblikk/en-proysen-som-gir-plass-til-oss-alle/#En Prøysen som gir plass til oss alle",
       "value": {
-        "title": "Kronikk: Forsvarets gløymde frontlinje",
-        "date": "2026-09-07",
-        "url": "https://musikkinnlandet.no/innblikk/kronikk-forsvarets-gloymde-frontlinje-2/",
+        "title": "En Prøysen som gir plass til oss alle",
+        "date": "2025-08-26",
+        "url": "https://musikkinnlandet.no/innblikk/en-proysen-som-gir-plass-til-oss-alle/",
         "source": "verified company website"
       },
       "availability": "available",
       "confidence": 0.85,
       "evidence_ids": [
-        "ev-fa68fa23339bc2b72e28"
+        "ev-310cad50c2f5125734bb"
       ],
       "reporting_period": null,
-      "effective_at": "2026-09-07",
+      "effective_at": "2025-08-26",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-319caebbcbd4b9936cb4",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/innblikk/eventyrlege-moglegheiter/#Kronikk: Eventyrlege moglegheiter",
+      "value": {
+        "title": "Kronikk: Eventyrlege moglegheiter",
+        "date": "2025-07-09",
+        "url": "https://musikkinnlandet.no/innblikk/eventyrlege-moglegheiter/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-7f84eeec4258f2a4e0f3"
+      ],
+      "reporting_period": null,
+      "effective_at": "2025-07-09",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-7fbfb18639283425c829",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/innblikk/hvordan-musikk-alltid-til-alle-tider-har-bygget-broer/#Hvordan musikk til alle tider har bygget broer",
+      "value": {
+        "title": "Hvordan musikk til alle tider har bygget broer",
+        "date": "2025-10-04",
+        "url": "https://musikkinnlandet.no/innblikk/hvordan-musikk-alltid-til-alle-tider-har-bygget-broer/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-9ffc130dde134b8a2dcb"
+      ],
+      "reporting_period": null,
+      "effective_at": "2025-10-04",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-7f2a6881453c885510c3",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/innblikk/kronikk-ansvarleg-kulturpolitikk/#Kronikk: Ansvarleg kulturpolitikk?",
+      "value": {
+        "title": "Kronikk: Ansvarleg kulturpolitikk?",
+        "date": "2026-11-02",
+        "url": "https://musikkinnlandet.no/innblikk/kronikk-ansvarleg-kulturpolitikk/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-695721fbffd0f5fd5c5f"
+      ],
+      "reporting_period": null,
+      "effective_at": "2026-11-02",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-ef7668ef69a49ebb874b",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/innblikk/kronikk-forsvarets-gloymde-frontlinje/#Kronikk: Forsvarets gløymde frontlinje",
+      "value": {
+        "title": "Kronikk: Forsvarets gløymde frontlinje",
+        "date": "2026-06-11",
+        "url": "https://musikkinnlandet.no/innblikk/kronikk-forsvarets-gloymde-frontlinje/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-b3f20989cec70f37c3d9"
+      ],
+      "reporting_period": null,
+      "effective_at": "2026-06-11",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-0b6bfd381aed49f8a455",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/innblikk/kronikk-hvorfor-i-all-verden-ma-vi-vaere-sa-kultiverte/#Kronikk: Hvorfor må vi være så kultiverte?",
+      "value": {
+        "title": "Kronikk: Hvorfor må vi være så kultiverte?",
+        "date": "2026-10-16",
+        "url": "https://musikkinnlandet.no/innblikk/kronikk-hvorfor-i-all-verden-ma-vi-vaere-sa-kultiverte/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-c196089e6d6df37a3de0"
+      ],
+      "reporting_period": null,
+      "effective_at": "2026-10-16",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-f1dfa6e6fe74491021f6",
@@ -1691,13 +1801,57 @@
       "availability": "available",
       "confidence": 0.85,
       "evidence_ids": [
-        "ev-61b84ad660a53537b6b3"
+        "ev-5d43563531cbb434c475"
       ],
       "reporting_period": null,
       "effective_at": "2026-03-05",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-a9e7539064ffb0e6e542",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/innblikk/kronikk-nar-kultur-ikke-en-gang-far-vaere-valgflesk/#Kronikk: Når kultur ikke en gang får være valgflesk",
+      "value": {
+        "title": "Kronikk: Når kultur ikke en gang får være valgflesk",
+        "date": "2025-09-08",
+        "url": "https://musikkinnlandet.no/innblikk/kronikk-nar-kultur-ikke-en-gang-far-vaere-valgflesk/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-4223cd8f2d3bc34c4861"
+      ],
+      "reporting_period": null,
+      "effective_at": "2025-09-08",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-9a9f43239a29e61d62c1",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/innblikk/miis-horingssvar-til-nou-22057-musikklandet/#MIIs høringssvar til NOU 2025:7 Musikklandet",
+      "value": {
+        "title": "MIIs høringssvar til NOU 2025:7 Musikklandet",
+        "date": "2025-11-20",
+        "url": "https://musikkinnlandet.no/innblikk/miis-horingssvar-til-nou-22057-musikklandet/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-6ed6ed58b45e0fc26aad"
+      ],
+      "reporting_period": null,
+      "effective_at": "2025-11-20",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-70ff43cd22f24c7e01f0",
@@ -1713,13 +1867,35 @@
       "availability": "available",
       "confidence": 0.85,
       "evidence_ids": [
-        "ev-61f1edd5b0531a262bdc"
+        "ev-bf0318fe4cfb37f16eab"
       ],
       "reporting_period": null,
       "effective_at": "2026-05-08",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-f10d6b6ccd04b89058a1",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/innblikk/skriftlig-innspill-til-statsbudsjettet-2026/#Skriftlig innspill til Statsbudsjettet 2026",
+      "value": {
+        "title": "Skriftlig innspill til Statsbudsjettet 2026",
+        "date": "2025-11-18",
+        "url": "https://musikkinnlandet.no/innblikk/skriftlig-innspill-til-statsbudsjettet-2026/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-a326fd06dc858d091aee"
+      ],
+      "reporting_period": null,
+      "effective_at": "2025-11-18",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-a076f391a466d402a998",
@@ -1735,36 +1911,13 @@
       "availability": "available",
       "confidence": 0.85,
       "evidence_ids": [
-        "ev-38996a167d2713e4d132",
-        "ev-e4f9cf8d570ff2d8a7c5"
+        "ev-542bb25fc1735b769786"
       ],
       "reporting_period": null,
       "effective_at": "2026-09-02",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
-    },
-    {
-      "id": "cl-b1a77eeb9450eae58f90",
-      "field": "news_item",
-      "section": "activity",
-      "key": "https://musikkinnlandet.no/nytt/grenselost-kulturnettverk/#Grenseløst kulturnettverk — Musikk Innlandet",
-      "value": {
-        "title": "Grenseløst kulturnettverk — Musikk Innlandet",
-        "date": "2026-09-02",
-        "url": "https://musikkinnlandet.no/nytt/grenselost-kulturnettverk/",
-        "source": "verified company website"
-      },
-      "availability": "available",
-      "confidence": 0.85,
-      "evidence_ids": [
-        "ev-25c737dbb62363ba672f"
-      ],
-      "reporting_period": null,
-      "effective_at": "2026-09-02",
-      "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-b6edac5793f0084e7faf",
@@ -1780,13 +1933,13 @@
       "availability": "available",
       "confidence": 0.85,
       "evidence_ids": [
-        "ev-4e8890b2de1fc3e3b035"
+        "ev-bcaf773e36d4a9e8a822"
       ],
       "reporting_period": null,
       "effective_at": "2026-03-13",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-12a2b2cc1e99b07d0ce4",
@@ -1802,35 +1955,13 @@
       "availability": "available",
       "confidence": 0.85,
       "evidence_ids": [
-        "ev-112e055b9eb2e920e6fe"
+        "ev-565dd8bc5145a8902f24"
       ],
       "reporting_period": null,
       "effective_at": "2026-04-17",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
-    },
-    {
-      "id": "cl-93397fe8f05e5ae55caf",
-      "field": "news_item",
-      "section": "activity",
-      "key": "https://musikkinnlandet.no/nytt/kronikk-forsvarets-gloymde-frontlinje/#Kronikk: Forsvarets gløymde frontlinje",
-      "value": {
-        "title": "Kronikk: Forsvarets gløymde frontlinje",
-        "date": "2026-06-11",
-        "url": "https://musikkinnlandet.no/nytt/kronikk-forsvarets-gloymde-frontlinje/",
-        "source": "verified company website"
-      },
-      "availability": "available",
-      "confidence": 0.85,
-      "evidence_ids": [
-        "ev-aa855c2d952633e1cfba"
-      ],
-      "reporting_period": null,
-      "effective_at": "2026-06-11",
-      "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-30dcb26b8281e4fbbc0a",
@@ -1846,13 +1977,35 @@
       "availability": "available",
       "confidence": 0.85,
       "evidence_ids": [
-        "ev-011e1c5c9853a76d2957"
+        "ev-6ede3cc3acfb8dd712da"
       ],
       "reporting_period": null,
       "effective_at": "2026-08-26",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-de09f05a4c434eb5b148",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/nytt/musikk-i-innlandet-pa-statsbudsjettet/#Musikk i Innlandet på statsbudsjettet",
+      "value": {
+        "title": "Musikk i Innlandet på statsbudsjettet",
+        "date": "2025-12-03",
+        "url": "https://musikkinnlandet.no/nytt/musikk-i-innlandet-pa-statsbudsjettet/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-4e233a42fd31895ae026"
+      ],
+      "reporting_period": null,
+      "effective_at": "2025-12-03",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-632b7ebc86045c11f99d",
@@ -1868,13 +2021,57 @@
       "availability": "available",
       "confidence": 0.85,
       "evidence_ids": [
-        "ev-f9a0f6e14e7dde8304c0"
+        "ev-88d1c82e15890f55142d"
       ],
       "reporting_period": null,
       "effective_at": "2025-12-20",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-d025b25e50ad02a4870b",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/nytt/regjeringens-kulturbudsjett-2026/#Kronikk: Regjeringens kulturbudsjett 2026",
+      "value": {
+        "title": "Kronikk: Regjeringens kulturbudsjett 2026",
+        "date": "2025-10-16",
+        "url": "https://musikkinnlandet.no/nytt/regjeringens-kulturbudsjett-2026/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-0e44c3235aeb49d7a3b0"
+      ],
+      "reporting_period": null,
+      "effective_at": "2025-10-16",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-955a61551c61c81cf8ff",
+      "field": "news_item",
+      "section": "activity",
+      "key": "https://musikkinnlandet.no/nytt/vi-trenger-et-nasjonalt-musikkloft/#Vi trenger et nasjonalt musikkløft!",
+      "value": {
+        "title": "Vi trenger et nasjonalt musikkløft!",
+        "date": "2026-10-08",
+        "url": "https://musikkinnlandet.no/nytt/vi-trenger-et-nasjonalt-musikkloft/",
+        "source": "verified company website"
+      },
+      "availability": "available",
+      "confidence": 0.85,
+      "evidence_ids": [
+        "ev-66c36adf891f3ae7c402"
+      ],
+      "reporting_period": null,
+      "effective_at": "2026-10-08",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-d1bc8010e6436d63afe9",
@@ -1888,13 +2085,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": "2021-01-28",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-38155994ccbba2ead66c",
@@ -1910,13 +2107,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": "2021-03-15",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-357ebb7030de26954c64",
@@ -1930,13 +2127,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-9b285d5f55330f44284e"
+        "ev-d24ad8cb2e10f04d9b93"
       ],
       "reporting_period": null,
       "effective_at": "2021-03-15",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-d0fef1c8532aba26a3c9",
@@ -1950,13 +2147,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-db98cf6ac285bb7222c5"
+        "ev-1a830f91ebbca2124024"
       ],
       "reporting_period": null,
       "effective_at": "2022-03-14",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-b742f7aae7195ca85494",
@@ -1970,13 +2167,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-db98cf6ac285bb7222c5"
+        "ev-1a830f91ebbca2124024"
       ],
       "reporting_period": null,
       "effective_at": "2022-03-15",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-fb5ed79940b9a4ed2a14",
@@ -1990,13 +2187,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-db98cf6ac285bb7222c5"
+        "ev-1a830f91ebbca2124024"
       ],
       "reporting_period": null,
       "effective_at": "2022-10-11",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-04764238f8f67451798c",
@@ -2010,13 +2207,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-db98cf6ac285bb7222c5"
+        "ev-1a830f91ebbca2124024"
       ],
       "reporting_period": null,
       "effective_at": "2023-11-22",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-e8b3e782b7bc06449a19",
@@ -2030,13 +2227,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-db98cf6ac285bb7222c5"
+        "ev-1a830f91ebbca2124024"
       ],
       "reporting_period": null,
       "effective_at": "2024-03-12",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-2f6a1e9740ac3a1a8269",
@@ -2050,13 +2247,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-db98cf6ac285bb7222c5"
+        "ev-1a830f91ebbca2124024"
       ],
       "reporting_period": null,
       "effective_at": "2025-11-10",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-ce2444ecb32d8b45370b",
@@ -2070,13 +2267,33 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-db98cf6ac285bb7222c5"
+        "ev-1a830f91ebbca2124024"
       ],
       "reporting_period": null,
       "effective_at": "2026-03-03",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
+    },
+    {
+      "id": "cl-280caa04d54024a98f7e",
+      "field": "registry_event",
+      "section": "activity",
+      "key": "role_update:2026-10-27",
+      "value": {
+        "event": "Roles changed in Enhetsregisteret",
+        "date": "2026-10-27"
+      },
+      "availability": "available",
+      "confidence": 0.99,
+      "evidence_ids": [
+        "ev-1a830f91ebbca2124024"
+      ],
+      "reporting_period": null,
+      "effective_at": "2026-10-27",
+      "note": null,
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-20572323c162819cb5fa",
@@ -2090,33 +2307,33 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39"
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
       "effective_at": "2022-02-24",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
-      "id": "cl-e951d5c764b74d4f5ec4",
+      "id": "cl-2272d650d69c957b0c91",
       "field": "registry_event",
       "section": "activity",
-      "key": "roles:REGN:2024-03-12",
+      "key": "roles:REGN:2026-10-27",
       "value": {
         "event": "Role group updated: Regnskapsfører",
-        "date": "2024-03-12"
+        "date": "2026-10-27"
       },
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39"
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
-      "effective_at": "2024-03-12",
+      "effective_at": "2026-10-27",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-36e81d76ced910bf2260",
@@ -2130,13 +2347,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39"
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
       "effective_at": "2026-03-03",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-91d450b7dace7ecab0bf",
@@ -2150,13 +2367,13 @@
       "availability": "available",
       "confidence": 0.99,
       "evidence_ids": [
-        "ev-80b160f041d2ac83ae39"
+        "ev-b85956b5713f2c182f96"
       ],
       "reporting_period": null,
       "effective_at": "2025-11-10",
       "note": null,
-      "first_seen": "2026-10-08T16:18:50Z",
-      "last_verified_at": "2026-10-08T16:18:50Z"
+      "first_seen": "2026-11-27T18:38:49Z",
+      "last_verified_at": "2026-11-27T18:38:49Z"
     },
     {
       "id": "cl-417dd2dae319ce41bca3",
@@ -2187,47 +2404,23 @@
   ],
   "evidence": [
     {
-      "id": "ev-00aa751d018b8ffb14c6",
-      "source_url": "https://musikkinnlandet.no/feed/",
-      "final_url": "https://musikkinnlandet.no/feed/",
+      "id": "ev-0e44c3235aeb49d7a3b0",
+      "source_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "final_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
       "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:52Z",
-      "content_sha256": "c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa",
-      "claim_span": "2026-02-06 En kunstopplevelse som åpner for refleksjon og kritisk tenkning",
+      "retrieved_at": "2026-11-27T18:36:09Z",
+      "content_sha256": "3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3",
+      "claim_span": "2025-10-16 Kronikk: Regjeringens kulturbudsjett 2026",
       "http_status": 200,
-      "extractor": "site_news_feed_v1",
-      "snapshot": "snapshots/c7/c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa.gz"
-    },
-    {
-      "id": "ev-011e1c5c9853a76d2957",
-      "source_url": "https://musikkinnlandet.no/feed/",
-      "final_url": "https://musikkinnlandet.no/feed/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:52Z",
-      "content_sha256": "c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa",
-      "claim_span": "2026-08-26 Kurs med Karstad",
-      "http_status": 200,
-      "extractor": "site_news_feed_v1",
-      "snapshot": "snapshots/c7/c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa.gz"
-    },
-    {
-      "id": "ev-028b942ea1cd2b7d6375",
-      "source_url": "https://musikkinnlandet.no/kontakt/",
-      "final_url": "https://musikkinnlandet.no/kontakt/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:50Z",
-      "content_sha256": "80fcc089863abd1d8859e8b2c97bcc111ed1618cad9dbf1e970bacb6db30fa96",
-      "claim_span": "Even Aleksander Hagen named on company website",
-      "http_status": 200,
-      "extractor": "site_role_mention_v1",
-      "snapshot": "snapshots/80/80fcc089863abd1d8859e8b2c97bcc111ed1618cad9dbf1e970bacb6db30fa96.gz"
+      "extractor": "site_news_wp_api_v1",
+      "snapshot": "snapshots/3c/3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3.gz"
     },
     {
       "id": "ev-0f17fa017b8aab9e35bb",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31; eiendeler.sumEiendeler=2478342.0",
       "http_status": 200,
@@ -2235,23 +2428,11 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-112e055b9eb2e920e6fe",
-      "source_url": "https://musikkinnlandet.no/feed/",
-      "final_url": "https://musikkinnlandet.no/feed/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:52Z",
-      "content_sha256": "c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa",
-      "claim_span": "2026-04-17 Neste Innpuls arrangeres i 2028",
-      "http_status": 200,
-      "extractor": "site_news_feed_v1",
-      "snapshot": "snapshots/c7/c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa.gz"
-    },
-    {
       "id": "ev-128ab9f9c4c1e820c28f",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31; egenkapitalGjeld.egenkapital.sumEgenkapital=1000000.0",
       "http_status": 200,
@@ -2263,7 +2444,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; resultatregnskapResultat.driftsresultat.driftskostnad.sumDriftskostnad=17973897.0",
       "http_status": 200,
@@ -2271,11 +2452,35 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
+      "id": "ev-159f574a41fc7f4b2ee0",
+      "source_url": "https://musikkinnlandet.no/",
+      "final_url": "https://musikkinnlandet.no/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:35:57Z",
+      "content_sha256": "921c810cfde4cf58e60dd1e7340c374bbc7f76ea218f273e966aa06809c38edc",
+      "claim_span": "link to https://instagram.com/musikkinnlandet",
+      "http_status": 200,
+      "extractor": "site_social_links_v2",
+      "snapshot": "snapshots/92/921c810cfde4cf58e60dd1e7340c374bbc7f76ea218f273e966aa06809c38edc.gz"
+    },
+    {
+      "id": "ev-1a830f91ebbca2124024",
+      "source_url": "https://data.brreg.no/enhetsregisteret/api/oppdateringer/roller?organisasjonsnummer=926790137&afterTime=2015-01-01T00:00:00.000Z&size=100",
+      "final_url": "https://data.brreg.no/enhetsregisteret/api/oppdateringer/roller?organisasjonsnummer=926790137&afterTime=2015-01-01T00:00:00.000Z&size=100",
+      "source_class": "official_registry",
+      "retrieved_at": "2026-11-27T18:35:48Z",
+      "content_sha256": "16c27d039799509f025ee59105c9bf8bd23b11c8dd0259c4bb136975ea3d3cce",
+      "claim_span": "10 role update events",
+      "http_status": 200,
+      "extractor": "brreg_role_updates_v1",
+      "snapshot": "snapshots/16/16c27d039799509f025ee59105c9bf8bd23b11c8dd0259c4bb136975ea3d3cce.gz"
+    },
+    {
       "id": "ev-1bdb2babee9020cee4e0",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; resultatregnskapResultat.ordinaertResultatFoerSkattekostnad=1.0",
       "http_status": 200,
@@ -2283,23 +2488,11 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-25c737dbb62363ba672f",
-      "source_url": "https://musikkinnlandet.no/nytt/grenselost-kulturnettverk/",
-      "final_url": "https://musikkinnlandet.no/nytt/grenselost-kulturnettverk/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:51Z",
-      "content_sha256": "ae69438316c015812df9256b4ef231e993fcb878cf3abbd1c1b1f1abee2394c5",
-      "claim_span": "2026-09-02 Grenseløst kulturnettverk — Musikk Innlandet",
-      "http_status": 200,
-      "extractor": "site_news_article_meta_v1",
-      "snapshot": "snapshots/ae/ae69438316c015812df9256b4ef231e993fcb878cf3abbd1c1b1f1abee2394c5.gz"
-    },
-    {
       "id": "ev-2bb7c8cb520b62b0c171",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31",
       "http_status": 200,
@@ -2307,35 +2500,47 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-38996a167d2713e4d132",
-      "source_url": "https://musikkinnlandet.no/nytt/grenselost-kulturnettverk/",
-      "final_url": "https://musikkinnlandet.no/nytt/grenselost-kulturnettverk/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:51Z",
-      "content_sha256": "ae69438316c015812df9256b4ef231e993fcb878cf3abbd1c1b1f1abee2394c5",
-      "claim_span": "2026-09-02 Grenseløst kulturnettverk",
-      "http_status": 200,
-      "extractor": "site_news_jsonld_v1",
-      "snapshot": "snapshots/ae/ae69438316c015812df9256b4ef231e993fcb878cf3abbd1c1b1f1abee2394c5.gz"
-    },
-    {
-      "id": "ev-3c9cf6a80fa8ac9dd875",
+      "id": "ev-2e30ce7afdb9b742c32d",
       "source_url": "https://musikkinnlandet.no/",
       "final_url": "https://musikkinnlandet.no/",
       "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:50Z",
-      "content_sha256": "e89811e2bce3587e5aa0f70dca82882e6cf1caff8fd4c12fd398e12bf2d6af3f",
-      "claim_span": "link to https://linkedin.com/company/musikk-i-innlandet",
+      "retrieved_at": "2026-11-27T18:35:57Z",
+      "content_sha256": "921c810cfde4cf58e60dd1e7340c374bbc7f76ea218f273e966aa06809c38edc",
+      "claim_span": "akt Musikk i Innlandet Besøksadresse: Storgata 9, 2815 Gjøvik Org.nr: 926 790 137 Postadresse: Musikk i Innlandet AS, Kauffeldts plass 1, 2815 Gjøvik K",
       "http_status": 200,
-      "extractor": "site_social_links_v2",
-      "snapshot": "snapshots/e8/e89811e2bce3587e5aa0f70dca82882e6cf1caff8fd4c12fd398e12bf2d6af3f.gz"
+      "extractor": "site_identity_gate_v2",
+      "snapshot": "snapshots/92/921c810cfde4cf58e60dd1e7340c374bbc7f76ea218f273e966aa06809c38edc.gz"
+    },
+    {
+      "id": "ev-310cad50c2f5125734bb",
+      "source_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "final_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:09Z",
+      "content_sha256": "3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3",
+      "claim_span": "2025-08-26 En Prøysen som gir plass til oss alle",
+      "http_status": 200,
+      "extractor": "site_news_wp_api_v1",
+      "snapshot": "snapshots/3c/3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3.gz"
+    },
+    {
+      "id": "ev-4223cd8f2d3bc34c4861",
+      "source_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "final_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:09Z",
+      "content_sha256": "3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3",
+      "claim_span": "2025-09-08 Kronikk: Når kultur ikke en gang får være valgflesk",
+      "http_status": 200,
+      "extractor": "site_news_wp_api_v1",
+      "snapshot": "snapshots/3c/3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3.gz"
     },
     {
       "id": "ev-45bf50c987c93a2151ca",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; egenkapitalGjeld.gjeldOversikt.sumGjeld=14862475.0",
       "http_status": 200,
@@ -2343,23 +2548,59 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-4e8890b2de1fc3e3b035",
-      "source_url": "https://musikkinnlandet.no/feed/",
-      "final_url": "https://musikkinnlandet.no/feed/",
+      "id": "ev-49b2644707f72c981f7b",
+      "source_url": "https://musikkinnlandet.no/kontakt/",
+      "final_url": "https://musikkinnlandet.no/kontakt/",
       "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:52Z",
-      "content_sha256": "c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa",
-      "claim_span": "2026-03-13 HEDERSPRISVINNER 2026",
+      "retrieved_at": "2026-11-27T18:35:59Z",
+      "content_sha256": "bfd9a0f6541823198f0422df3525d158d52e672289acb7b5cae8d5968034de8a",
+      "claim_span": "Even Aleksander Hagen named on company website",
       "http_status": 200,
-      "extractor": "site_news_feed_v1",
-      "snapshot": "snapshots/c7/c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa.gz"
+      "extractor": "site_role_mention_v1",
+      "snapshot": "snapshots/bf/bfd9a0f6541823198f0422df3525d158d52e672289acb7b5cae8d5968034de8a.gz"
+    },
+    {
+      "id": "ev-4e233a42fd31895ae026",
+      "source_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "final_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:09Z",
+      "content_sha256": "3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3",
+      "claim_span": "2025-12-03 Musikk i Innlandet på statsbudsjettet",
+      "http_status": 200,
+      "extractor": "site_news_wp_api_v1",
+      "snapshot": "snapshots/3c/3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3.gz"
+    },
+    {
+      "id": "ev-542bb25fc1735b769786",
+      "source_url": "https://musikkinnlandet.no/nytt/grenselost-kulturnettverk/",
+      "final_url": "https://musikkinnlandet.no/nytt/grenselost-kulturnettverk/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:01Z",
+      "content_sha256": "e6f8f0449b72b3a605e1ea22b15c35f3ee06c9983fef3e305d3c61f5432e2333",
+      "claim_span": "2026-09-02 Grenseløst kulturnettverk",
+      "http_status": 200,
+      "extractor": "site_news_jsonld_v1",
+      "snapshot": "snapshots/e6/e6f8f0449b72b3a605e1ea22b15c35f3ee06c9983fef3e305d3c61f5432e2333.gz"
+    },
+    {
+      "id": "ev-565dd8bc5145a8902f24",
+      "source_url": "https://musikkinnlandet.no/nytt/innpuls-2028/",
+      "final_url": "https://musikkinnlandet.no/nytt/innpuls-2028/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:02Z",
+      "content_sha256": "18d414489fb2f10d04bfde45e119918118aefa1bed14cf5e1fb5b064ede0298c",
+      "claim_span": "2026-04-17 Neste Innpuls arrangeres i 2028",
+      "http_status": 200,
+      "extractor": "site_news_jsonld_v1",
+      "snapshot": "snapshots/18/18d414489fb2f10d04bfde45e119918118aefa1bed14cf5e1fb5b064ede0298c.gz"
     },
     {
       "id": "ev-5792a6f7e9bdd9989af2",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31",
       "http_status": 200,
@@ -2371,7 +2612,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31; resultatregnskapResultat.driftsresultat.driftskostnad.sumDriftskostnad=17364685.0",
       "http_status": 200,
@@ -2383,7 +2624,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; eiendeler.sumBankinnskuddOgKontanter=15595297.0",
       "http_status": 200,
@@ -2395,7 +2636,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; egenkapitalGjeld.gjeldOversikt.sumGjeld=7598845.0",
       "http_status": 200,
@@ -2403,71 +2644,59 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-5c81feddb4736c5a4fa7",
-      "source_url": "https://musikkinnlandet.no/kontakt/",
-      "final_url": "https://musikkinnlandet.no/kontakt/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:50Z",
-      "content_sha256": "80fcc089863abd1d8859e8b2c97bcc111ed1618cad9dbf1e970bacb6db30fa96",
-      "claim_span": "Solbjørg Tveiten named on company website",
-      "http_status": 200,
-      "extractor": "site_role_mention_v1",
-      "snapshot": "snapshots/80/80fcc089863abd1d8859e8b2c97bcc111ed1618cad9dbf1e970bacb6db30fa96.gz"
-    },
-    {
-      "id": "ev-5ff006910cd94eda4595",
-      "source_url": "https://musikkinnlandet.no/",
-      "final_url": "https://musikkinnlandet.no/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:50Z",
-      "content_sha256": "e89811e2bce3587e5aa0f70dca82882e6cf1caff8fd4c12fd398e12bf2d6af3f",
-      "claim_span": "link to https://facebook.com/musikkiinnlandet",
-      "http_status": 200,
-      "extractor": "site_social_links_v2",
-      "snapshot": "snapshots/e8/e89811e2bce3587e5aa0f70dca82882e6cf1caff8fd4c12fd398e12bf2d6af3f.gz"
-    },
-    {
-      "id": "ev-60228442b99f863fef5c",
-      "source_url": "https://musikkinnlandet.no/kontakt/",
-      "final_url": "https://musikkinnlandet.no/kontakt/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:50Z",
-      "content_sha256": "80fcc089863abd1d8859e8b2c97bcc111ed1618cad9dbf1e970bacb6db30fa96",
-      "claim_span": "Randi Eek Thorsen named on company website",
-      "http_status": 200,
-      "extractor": "site_role_mention_v1",
-      "snapshot": "snapshots/80/80fcc089863abd1d8859e8b2c97bcc111ed1618cad9dbf1e970bacb6db30fa96.gz"
-    },
-    {
-      "id": "ev-61b84ad660a53537b6b3",
+      "id": "ev-5d43563531cbb434c475",
       "source_url": "https://musikkinnlandet.no/feed/",
       "final_url": "https://musikkinnlandet.no/feed/",
       "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:52Z",
-      "content_sha256": "c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa",
+      "retrieved_at": "2026-11-27T18:36:02Z",
+      "content_sha256": "43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3",
       "claim_span": "2026-03-05 Kronikk: Mister vi fotfeste nå?",
       "http_status": 200,
       "extractor": "site_news_feed_v1",
-      "snapshot": "snapshots/c7/c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa.gz"
+      "snapshot": "snapshots/43/43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3.gz"
     },
     {
-      "id": "ev-61f1edd5b0531a262bdc",
+      "id": "ev-5d6fc1b3d49a92ec4116",
+      "source_url": "https://musikkinnlandet.no/",
+      "final_url": "https://musikkinnlandet.no/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:35:57Z",
+      "content_sha256": "921c810cfde4cf58e60dd1e7340c374bbc7f76ea218f273e966aa06809c38edc",
+      "claim_span": "link to https://linkedin.com/company/musikk-i-innlandet",
+      "http_status": 200,
+      "extractor": "site_social_links_v2",
+      "snapshot": "snapshots/92/921c810cfde4cf58e60dd1e7340c374bbc7f76ea218f273e966aa06809c38edc.gz"
+    },
+    {
+      "id": "ev-5fce6a07a617255327e1",
+      "source_url": "https://musikkinnlandet.no/",
+      "final_url": "https://musikkinnlandet.no/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:35:57Z",
+      "content_sha256": "921c810cfde4cf58e60dd1e7340c374bbc7f76ea218f273e966aa06809c38edc",
+      "claim_span": "link to https://facebook.com/musikkiinnlandet",
+      "http_status": 200,
+      "extractor": "site_social_links_v2",
+      "snapshot": "snapshots/92/921c810cfde4cf58e60dd1e7340c374bbc7f76ea218f273e966aa06809c38edc.gz"
+    },
+    {
+      "id": "ev-66c36adf891f3ae7c402",
       "source_url": "https://musikkinnlandet.no/feed/",
       "final_url": "https://musikkinnlandet.no/feed/",
       "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:52Z",
-      "content_sha256": "c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa",
-      "claim_span": "2026-05-08 Musikk, fellesskap og beredskap",
+      "retrieved_at": "2026-11-27T18:36:02Z",
+      "content_sha256": "43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3",
+      "claim_span": "2026-10-08 Vi trenger et nasjonalt musikkløft!",
       "http_status": 200,
       "extractor": "site_news_feed_v1",
-      "snapshot": "snapshots/c7/c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa.gz"
+      "snapshot": "snapshots/43/43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3.gz"
     },
     {
       "id": "ev-67fb5c5fa871b0978034",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; resultatregnskapResultat.finansresultat.nettoFinans=-2097.0",
       "http_status": 200,
@@ -2475,11 +2704,23 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
+      "id": "ev-695721fbffd0f5fd5c5f",
+      "source_url": "https://musikkinnlandet.no/feed/",
+      "final_url": "https://musikkinnlandet.no/feed/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:02Z",
+      "content_sha256": "43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3",
+      "claim_span": "2026-11-02 Kronikk: Ansvarleg kulturpolitikk?",
+      "http_status": 200,
+      "extractor": "site_news_feed_v1",
+      "snapshot": "snapshots/43/43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3.gz"
+    },
+    {
       "id": "ev-6bf5ae56ffde1030df7b",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31; resultatregnskapResultat.driftsresultat.driftsresultat=3501.0",
       "http_status": 200,
@@ -2491,7 +2732,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31; egenkapitalGjeld.gjeldOversikt.sumGjeld=1478342.0",
       "http_status": 200,
@@ -2499,11 +2740,35 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
+      "id": "ev-6ed6ed58b45e0fc26aad",
+      "source_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "final_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:09Z",
+      "content_sha256": "3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3",
+      "claim_span": "2025-11-20 MIIs høringssvar til NOU 2025:7 Musikklandet",
+      "http_status": 200,
+      "extractor": "site_news_wp_api_v1",
+      "snapshot": "snapshots/3c/3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3.gz"
+    },
+    {
+      "id": "ev-6ede3cc3acfb8dd712da",
+      "source_url": "https://musikkinnlandet.no/feed/",
+      "final_url": "https://musikkinnlandet.no/feed/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:02Z",
+      "content_sha256": "43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3",
+      "claim_span": "2026-08-26 Kurs med Karstad",
+      "http_status": 200,
+      "extractor": "site_news_feed_v1",
+      "snapshot": "snapshots/43/43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3.gz"
+    },
+    {
       "id": "ev-714f53800729b0360d07",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; resultatregnskapResultat.driftsresultat.driftsresultat=4860.0",
       "http_status": 200,
@@ -2515,7 +2780,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/926790137/aar",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/926790137/aar",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:13:26Z",
+      "retrieved_at": "2026-11-27T18:36:23Z",
       "content_sha256": "3224f0706bd3ffc731997668057588188a2f2ceb01a45d0d434e8929f7100c8e",
       "claim_span": "years=2025,2024,2023,2022,2021",
       "http_status": 200,
@@ -2527,7 +2792,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; resultatregnskapResultat.finansresultat.nettoFinans=-4860.0",
       "http_status": 200,
@@ -2535,11 +2800,23 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
+      "id": "ev-7f84eeec4258f2a4e0f3",
+      "source_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "final_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:09Z",
+      "content_sha256": "3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3",
+      "claim_span": "2025-07-09 Kronikk: Eventyrlege moglegheiter",
+      "http_status": 200,
+      "extractor": "site_news_wp_api_v1",
+      "snapshot": "snapshots/3c/3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3.gz"
+    },
+    {
       "id": "ev-804c9a70459951a8b67a",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31; resultatregnskapResultat.finansresultat.nettoFinans=-3501.0",
       "http_status": 200,
@@ -2547,23 +2824,23 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-80b160f041d2ac83ae39",
-      "source_url": "https://data.brreg.no/enhetsregisteret/api/enheter/926790137/roller",
-      "final_url": "https://data.brreg.no/enhetsregisteret/api/enheter/926790137/roller",
-      "source_class": "official_registry",
-      "retrieved_at": "2026-10-08T16:12:37Z",
-      "content_sha256": "872659c7e6d689d2b50d22b92fd0cfbcbd910ed2849800b52ed8a864966a9b8b",
-      "claim_span": "rollegrupper",
+      "id": "ev-806f7029ad9fbc51cade",
+      "source_url": "https://musikkinnlandet.no/kontakt/",
+      "final_url": "https://musikkinnlandet.no/kontakt/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:35:59Z",
+      "content_sha256": "bfd9a0f6541823198f0422df3525d158d52e672289acb7b5cae8d5968034de8a",
+      "claim_span": "Margrethe Haarr named on company website",
       "http_status": 200,
-      "extractor": "brreg_roles_v1",
-      "snapshot": "snapshots/87/872659c7e6d689d2b50d22b92fd0cfbcbd910ed2849800b52ed8a864966a9b8b.gz"
+      "extractor": "site_role_mention_v1",
+      "snapshot": "snapshots/bf/bfd9a0f6541823198f0422df3525d158d52e672289acb7b5cae8d5968034de8a.gz"
     },
     {
       "id": "ev-860317aff3ed306efd55",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; resultatregnskapResultat.driftsresultat.driftsinntekter.sumDriftsinntekter=14152343.0",
       "http_status": 200,
@@ -2571,11 +2848,23 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
+      "id": "ev-88d1c82e15890f55142d",
+      "source_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "final_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:09Z",
+      "content_sha256": "3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3",
+      "claim_span": "2025-12-20 Ny åremålsperiode for Solbjørg Tveiten som kunstnerisk leder",
+      "http_status": 200,
+      "extractor": "site_news_wp_api_v1",
+      "snapshot": "snapshots/3c/3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3.gz"
+    },
+    {
       "id": "ev-890648e9dcc2a2fc02f2",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; eiendeler.sumEiendeler=8598845.0",
       "http_status": 200,
@@ -2583,23 +2872,23 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-8a56ddf92c5f2b058d65",
-      "source_url": "https://data.brreg.no/enhetsregisteret/api/underenheter?overordnetEnhet=926790137&size=200",
-      "final_url": "https://data.brreg.no/enhetsregisteret/api/underenheter?overordnetEnhet=926790137&size=200",
-      "source_class": "official_registry",
-      "retrieved_at": "2026-10-08T16:12:45Z",
-      "content_sha256": "b4897f71b07727a0946903158cba54b52ecb6ab53950909c4a4451a292a0fb86",
-      "claim_span": "overordnetEnhet=926790137",
+      "id": "ev-89ece2866d2a9a180913",
+      "source_url": "https://musikkinnlandet.no/feed/",
+      "final_url": "https://musikkinnlandet.no/feed/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:02Z",
+      "content_sha256": "43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3",
+      "claim_span": "2026-02-06 En kunstopplevelse som åpner for refleksjon og kritisk tenkning",
       "http_status": 200,
-      "extractor": "brreg_subunits_v1",
-      "snapshot": "snapshots/b4/b4897f71b07727a0946903158cba54b52ecb6ab53950909c4a4451a292a0fb86.gz"
+      "extractor": "site_news_feed_v1",
+      "snapshot": "snapshots/43/43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3.gz"
     },
     {
       "id": "ev-8b7862aee958cdbbc6d1",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; egenkapitalGjeld.egenkapital.sumEgenkapital=1000000.0",
       "http_status": 200,
@@ -2607,23 +2896,11 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-8bdc8c485162be5030f0",
-      "source_url": "https://musikkinnlandet.no/kontakt/",
-      "final_url": "https://musikkinnlandet.no/kontakt/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:50Z",
-      "content_sha256": "80fcc089863abd1d8859e8b2c97bcc111ed1618cad9dbf1e970bacb6db30fa96",
-      "claim_span": "Margrethe Haarr named on company website",
-      "http_status": 200,
-      "extractor": "site_role_mention_v1",
-      "snapshot": "snapshots/80/80fcc089863abd1d8859e8b2c97bcc111ed1618cad9dbf1e970bacb6db30fa96.gz"
-    },
-    {
       "id": "ev-8f018615e438051cdfd0",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; resultatregnskapResultat.driftsresultat.driftskostnad.sumDriftskostnad=14150246.0",
       "http_status": 200,
@@ -2635,7 +2912,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31",
       "http_status": 200,
@@ -2647,7 +2924,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; resultatregnskapResultat.driftsresultat.driftsresultat=2097.0",
       "http_status": 200,
@@ -2655,23 +2932,23 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-9b285d5f55330f44284e",
-      "source_url": "https://data.brreg.no/enhetsregisteret/api/enheter/926790137",
-      "final_url": "https://data.brreg.no/enhetsregisteret/api/enheter/926790137",
-      "source_class": "official_registry",
-      "retrieved_at": "2026-10-08T16:12:33Z",
-      "content_sha256": "0c151327ff98baa03600df7543f04ff9f1837e4cd03c3fe21b44154b867230cd",
-      "claim_span": "organisasjonsnummer=926790137",
+      "id": "ev-9a9d77a1048d3516925a",
+      "source_url": "https://musikkinnlandet.no/kontakt/",
+      "final_url": "https://musikkinnlandet.no/kontakt/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:35:59Z",
+      "content_sha256": "bfd9a0f6541823198f0422df3525d158d52e672289acb7b5cae8d5968034de8a",
+      "claim_span": "Randi Eek Thorsen named on company website",
       "http_status": 200,
-      "extractor": "brreg_entity_v1",
-      "snapshot": "snapshots/0c/0c151327ff98baa03600df7543f04ff9f1837e4cd03c3fe21b44154b867230cd.gz"
+      "extractor": "site_role_mention_v1",
+      "snapshot": "snapshots/bf/bfd9a0f6541823198f0422df3525d158d52e672289acb7b5cae8d5968034de8a.gz"
     },
     {
       "id": "ev-9d6396ff27b65a4bcf7b",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31; eiendeler.sumBankinnskuddOgKontanter=1988223.0",
       "http_status": 200,
@@ -2679,11 +2956,35 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
+      "id": "ev-9ffc130dde134b8a2dcb",
+      "source_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "final_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:09Z",
+      "content_sha256": "3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3",
+      "claim_span": "2025-10-04 Hvordan musikk til alle tider har bygget broer",
+      "http_status": 200,
+      "extractor": "site_news_wp_api_v1",
+      "snapshot": "snapshots/3c/3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3.gz"
+    },
+    {
+      "id": "ev-a326fd06dc858d091aee",
+      "source_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "final_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:09Z",
+      "content_sha256": "3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3",
+      "claim_span": "2025-11-18 Skriftlig innspill til Statsbudsjettet 2026",
+      "http_status": 200,
+      "extractor": "site_news_wp_api_v1",
+      "snapshot": "snapshots/3c/3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3.gz"
+    },
+    {
       "id": "ev-a4f511cbb6219c1a0ed3",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; resultatregnskapResultat.driftsresultat.driftsinntekter.sumDriftsinntekter=17978756.0",
       "http_status": 200,
@@ -2695,7 +2996,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31; resultatregnskapResultat.driftsresultat.driftsinntekter.sumDriftsinntekter=17368185.0",
       "http_status": 200,
@@ -2703,23 +3004,11 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-aa855c2d952633e1cfba",
-      "source_url": "https://musikkinnlandet.no/feed/",
-      "final_url": "https://musikkinnlandet.no/feed/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:52Z",
-      "content_sha256": "c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa",
-      "claim_span": "2026-06-11 Kronikk: Forsvarets gløymde frontlinje",
-      "http_status": 200,
-      "extractor": "site_news_feed_v1",
-      "snapshot": "snapshots/c7/c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa.gz"
-    },
-    {
       "id": "ev-ad25c043d218e72c916b",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; resultatregnskapResultat.driftsresultat.driftskostnad.loennskostnad=4505035.0",
       "http_status": 200,
@@ -2727,23 +3016,83 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-af1f5f32f3cbacde2e31",
-      "source_url": "https://musikkinnlandet.no/kontakt/",
-      "final_url": "https://musikkinnlandet.no/kontakt/",
+      "id": "ev-b3f20989cec70f37c3d9",
+      "source_url": "https://musikkinnlandet.no/feed/",
+      "final_url": "https://musikkinnlandet.no/feed/",
       "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:50Z",
-      "content_sha256": "80fcc089863abd1d8859e8b2c97bcc111ed1618cad9dbf1e970bacb6db30fa96",
-      "claim_span": "Ellen Andrea Wang named on company website",
+      "retrieved_at": "2026-11-27T18:36:02Z",
+      "content_sha256": "43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3",
+      "claim_span": "2026-06-11 Kronikk: Forsvarets gløymde frontlinje",
       "http_status": 200,
-      "extractor": "site_role_mention_v1",
-      "snapshot": "snapshots/80/80fcc089863abd1d8859e8b2c97bcc111ed1618cad9dbf1e970bacb6db30fa96.gz"
+      "extractor": "site_news_feed_v1",
+      "snapshot": "snapshots/43/43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3.gz"
+    },
+    {
+      "id": "ev-b85956b5713f2c182f96",
+      "source_url": "https://data.brreg.no/enhetsregisteret/api/enheter/926790137/roller",
+      "final_url": "https://data.brreg.no/enhetsregisteret/api/enheter/926790137/roller",
+      "source_class": "official_registry",
+      "retrieved_at": "2026-11-27T18:35:44Z",
+      "content_sha256": "e17add367ab40b28847520d78a2ae70290ac6c674cbd25271443925187a9a710",
+      "claim_span": "rollegrupper",
+      "http_status": 200,
+      "extractor": "brreg_roles_v1",
+      "snapshot": "snapshots/e1/e17add367ab40b28847520d78a2ae70290ac6c674cbd25271443925187a9a710.gz"
+    },
+    {
+      "id": "ev-bcaf773e36d4a9e8a822",
+      "source_url": "https://musikkinnlandet.no/feed/",
+      "final_url": "https://musikkinnlandet.no/feed/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:02Z",
+      "content_sha256": "43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3",
+      "claim_span": "2026-03-13 HEDERSPRISVINNER 2026",
+      "http_status": 200,
+      "extractor": "site_news_feed_v1",
+      "snapshot": "snapshots/43/43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3.gz"
+    },
+    {
+      "id": "ev-bf0318fe4cfb37f16eab",
+      "source_url": "https://musikkinnlandet.no/feed/",
+      "final_url": "https://musikkinnlandet.no/feed/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:02Z",
+      "content_sha256": "43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3",
+      "claim_span": "2026-05-08 Musikk, fellesskap og beredskap",
+      "http_status": 200,
+      "extractor": "site_news_feed_v1",
+      "snapshot": "snapshots/43/43f4c9b1505627032d648f7bbf89f13db17d6804dfeaee3103826c2837bdf9e3.gz"
+    },
+    {
+      "id": "ev-c196089e6d6df37a3de0",
+      "source_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "final_url": "https://musikkinnlandet.no/wp-json/wp/v2/posts?per_page=20&_fields=date_gmt,link,title",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:36:09Z",
+      "content_sha256": "3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3",
+      "claim_span": "2026-10-16 Kronikk: Hvorfor må vi være så kultiverte?",
+      "http_status": 200,
+      "extractor": "site_news_wp_api_v1",
+      "snapshot": "snapshots/3c/3c79a942b7a12b11dca026f7db9449f74b58807c8a5a2f2217437e68bf03c5a3.gz"
+    },
+    {
+      "id": "ev-c1a3f52647f980ac24f4",
+      "source_url": "https://data.brreg.no/enhetsregisteret/api/underenheter?overordnetEnhet=926790137&size=200",
+      "final_url": "https://data.brreg.no/enhetsregisteret/api/underenheter?overordnetEnhet=926790137&size=200",
+      "source_class": "official_registry",
+      "retrieved_at": "2026-11-27T18:35:53Z",
+      "content_sha256": "6eb8a1dfac72237dc0f8d813023f04c1fdb8be296dc8d61658d983667e291689",
+      "claim_span": "overordnetEnhet=926790137",
+      "http_status": 200,
+      "extractor": "brreg_subunits_v1",
+      "snapshot": "snapshots/6e/6eb8a1dfac72237dc0f8d813023f04c1fdb8be296dc8d61658d983667e291689.gz"
     },
     {
       "id": "ev-c9c2129573e801e3b3cc",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31; resultatregnskapResultat.aarsresultat=0.0",
       "http_status": 200,
@@ -2751,23 +3100,35 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-d4a966e339a100c14299",
-      "source_url": "https://musikkinnlandet.no/",
-      "final_url": "https://musikkinnlandet.no/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:50Z",
-      "content_sha256": "e89811e2bce3587e5aa0f70dca82882e6cf1caff8fd4c12fd398e12bf2d6af3f",
-      "claim_span": "link to https://instagram.com/musikkinnlandet",
+      "id": "ev-d24ad8cb2e10f04d9b93",
+      "source_url": "https://data.brreg.no/enhetsregisteret/api/enheter/926790137",
+      "final_url": "https://data.brreg.no/enhetsregisteret/api/enheter/926790137",
+      "source_class": "official_registry",
+      "retrieved_at": "2026-11-27T18:35:37Z",
+      "content_sha256": "9da13c49b0c1d0ac8fa28f7dc9425fc6d93f3c90145982e7de9d82148a1143d1",
+      "claim_span": "organisasjonsnummer=926790137",
       "http_status": 200,
-      "extractor": "site_social_links_v2",
-      "snapshot": "snapshots/e8/e89811e2bce3587e5aa0f70dca82882e6cf1caff8fd4c12fd398e12bf2d6af3f.gz"
+      "extractor": "brreg_entity_v1",
+      "snapshot": "snapshots/9d/9da13c49b0c1d0ac8fa28f7dc9425fc6d93f3c90145982e7de9d82148a1143d1.gz"
+    },
+    {
+      "id": "ev-d61ec620329c8369bf3c",
+      "source_url": "https://musikkinnlandet.no/kontakt/",
+      "final_url": "https://musikkinnlandet.no/kontakt/",
+      "source_class": "company_owned",
+      "retrieved_at": "2026-11-27T18:35:59Z",
+      "content_sha256": "bfd9a0f6541823198f0422df3525d158d52e672289acb7b5cae8d5968034de8a",
+      "claim_span": "Solbjørg Tveiten named on company website",
+      "http_status": 200,
+      "extractor": "site_role_mention_v1",
+      "snapshot": "snapshots/bf/bfd9a0f6541823198f0422df3525d158d52e672289acb7b5cae8d5968034de8a.gz"
     },
     {
       "id": "ev-d9b5e6501c60ab061a80",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; resultatregnskapResultat.driftsresultat.driftskostnad.loennskostnad=5400843.0",
       "http_status": 200,
@@ -2779,7 +3140,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; egenkapitalGjeld.egenkapital.sumEgenkapital=1000000.0",
       "http_status": 200,
@@ -2787,47 +3148,11 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-db98cf6ac285bb7222c5",
-      "source_url": "https://data.brreg.no/enhetsregisteret/api/oppdateringer/roller?organisasjonsnummer=926790137&afterTime=2015-01-01T00:00:00.000Z&size=100",
-      "final_url": "https://data.brreg.no/enhetsregisteret/api/oppdateringer/roller?organisasjonsnummer=926790137&afterTime=2015-01-01T00:00:00.000Z&size=100",
-      "source_class": "official_registry",
-      "retrieved_at": "2026-10-08T16:12:41Z",
-      "content_sha256": "5c1a1b528a34f6a0d9d5b1f0e3c222976754a0336895661fc5bfab1db6250993",
-      "claim_span": "9 role update events",
-      "http_status": 200,
-      "extractor": "brreg_role_updates_v1",
-      "snapshot": "snapshots/5c/5c1a1b528a34f6a0d9d5b1f0e3c222976754a0336895661fc5bfab1db6250993.gz"
-    },
-    {
-      "id": "ev-df6c58d6079a381ffed8",
-      "source_url": "https://musikkinnlandet.no/",
-      "final_url": "https://musikkinnlandet.no/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:50Z",
-      "content_sha256": "e89811e2bce3587e5aa0f70dca82882e6cf1caff8fd4c12fd398e12bf2d6af3f",
-      "claim_span": "akt Musikk i Innlandet Besøksadresse: Storgata 9, 2815 Gjøvik Org.nr: 926 790 137 Postadresse: Musikk i Innlandet AS, Kauffeldts plass 1, 2815 Gjøvik K",
-      "http_status": 200,
-      "extractor": "site_identity_gate_v2",
-      "snapshot": "snapshots/e8/e89811e2bce3587e5aa0f70dca82882e6cf1caff8fd4c12fd398e12bf2d6af3f.gz"
-    },
-    {
-      "id": "ev-e4f9cf8d570ff2d8a7c5",
-      "source_url": "https://musikkinnlandet.no/feed/",
-      "final_url": "https://musikkinnlandet.no/feed/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:52Z",
-      "content_sha256": "c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa",
-      "claim_span": "2026-09-02 Grenseløst kulturnettverk",
-      "http_status": 200,
-      "extractor": "site_news_feed_v1",
-      "snapshot": "snapshots/c7/c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa.gz"
-    },
-    {
       "id": "ev-eb5e2b79fd9a4d2cb72e",
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; resultatregnskapResultat.ordinaertResultatFoerSkattekostnad=0.0",
       "http_status": 200,
@@ -2839,7 +3164,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2025-01-01..2025-12-31; resultatregnskapResultat.driftsresultat.driftskostnad.loennskostnad=6222402.0",
       "http_status": 200,
@@ -2851,7 +3176,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; resultatregnskapResultat.aarsresultat=0.0",
       "http_status": 200,
@@ -2863,7 +3188,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; eiendeler.sumEiendeler=15862475.0",
       "http_status": 200,
@@ -2875,7 +3200,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2023-01-01..2023-12-31; resultatregnskapResultat.aarsresultat=0.0",
       "http_status": 200,
@@ -2887,7 +3212,7 @@
       "source_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "final_url": "https://data.brreg.no/regnskapsregisteret/regnskap/926790137",
       "source_class": "official_accounts",
-      "retrieved_at": "2026-10-08T16:12:49Z",
+      "retrieved_at": "2026-11-27T18:35:56Z",
       "content_sha256": "4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767",
       "claim_span": "regnskapstype=SELSKAP; periode=2024-01-01..2024-12-31; eiendeler.sumBankinnskuddOgKontanter=8161768.0",
       "http_status": 200,
@@ -2895,36 +3220,24 @@
       "snapshot": "snapshots/47/4761ce1e53247794d37bcd25f70759e46417740ed805c65eb799a3d605166767.gz"
     },
     {
-      "id": "ev-f9a0f6e14e7dde8304c0",
-      "source_url": "https://musikkinnlandet.no/feed/",
-      "final_url": "https://musikkinnlandet.no/feed/",
+      "id": "ev-fb4aa8bddd37df4c8bec",
+      "source_url": "https://musikkinnlandet.no/kontakt/",
+      "final_url": "https://musikkinnlandet.no/kontakt/",
       "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:52Z",
-      "content_sha256": "c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa",
-      "claim_span": "2025-12-20 Ny åremålsperiode for Solbjørg Tveiten som kunstnerisk leder",
+      "retrieved_at": "2026-11-27T18:35:59Z",
+      "content_sha256": "bfd9a0f6541823198f0422df3525d158d52e672289acb7b5cae8d5968034de8a",
+      "claim_span": "Ellen Andrea Wang named on company website",
       "http_status": 200,
-      "extractor": "site_news_feed_v1",
-      "snapshot": "snapshots/c7/c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa.gz"
-    },
-    {
-      "id": "ev-fa68fa23339bc2b72e28",
-      "source_url": "https://musikkinnlandet.no/feed/",
-      "final_url": "https://musikkinnlandet.no/feed/",
-      "source_class": "company_owned",
-      "retrieved_at": "2026-10-08T16:12:52Z",
-      "content_sha256": "c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa",
-      "claim_span": "2026-09-07 Kronikk: Forsvarets gløymde frontlinje",
-      "http_status": 200,
-      "extractor": "site_news_feed_v1",
-      "snapshot": "snapshots/c7/c739292cfd69346b31011b49631ca6c738c89aa11ffce7ffeea2715adf6fe6aa.gz"
+      "extractor": "site_role_mention_v1",
+      "snapshot": "snapshots/bf/bfd9a0f6541823198f0422df3525d158d52e672289acb7b5cae8d5968034de8a.gz"
     }
   ],
   "changes": [],
   "errors": [],
   "operations": {
-    "requests": 17,
-    "runtime_ms": 24171,
+    "requests": 19,
+    "runtime_ms": 38030,
     "third_party_cost_usd": 0.0,
-    "bytes": 754888
+    "bytes": 829731
   }
 }

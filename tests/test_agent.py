@@ -420,3 +420,84 @@ def test_withheld_website_note_is_plain_language():
     assert note.startswith("A possible website, seafood.no")
     assert "guessed_domain" not in note and "corroboration" not in note
     assert note.endswith("It is not shown as the company's website.")
+
+
+# ---- precision and news recall (round-2 scoring feedback) ------------------------------------------
+def _page(kind: str, url: str, body: str) -> Page:
+    response = Response(url=url, final_url=url, status=200, headers={}, body=body.encode(), elapsed_ms=1, retrieved_at="t")
+    return Page(kind=kind, url=url, final_url=url, response=response, html=body)
+
+
+def test_unverified_registry_website_is_not_published():
+    from norway_company_agent.agent import retract_unverified_registry_website
+    franchise = Profile("916617445", SnapshotStore(None))
+    franchise.claim("registry_website", "declared", "www.7-eleven.no", ["ev-1"])
+    retract_unverified_registry_website(franchise)
+    assert not any(item["field"] == "registry_website" for item in franchise.claims.values())
+    own = Profile("916617445", SnapshotStore(None))
+    own.claim("registry_website", "declared", "www.lgr.no", ["ev-1"])
+    own.claim("official_website", "primary", "https://lgr.no/", ["ev-2"])
+    retract_unverified_registry_website(own)
+    assert any(item["field"] == "registry_website" for item in own.claims.values())
+
+
+def test_news_keeps_recent_publish_dates_once_per_url():
+    from norway_company_agent.site_extract import _extract_news
+    profile = Profile("916617445", SnapshotStore(None))
+    feed = _page("feed", "https://lgr.no/feed/", """<rss><channel>
+      <item><title>Nytt glassrekkverk levert</title><link>https://lgr.no/nytt-rekkverk/</link><pubDate>Tue, 03 Jun 2025 10:00:00 +0000</pubDate></item>
+      <item><title>Gammel nyhet fra arkivet</title><link>https://lgr.no/gammel/</link><pubDate>Wed, 15 Aug 2018 10:00:00 +0000</pubDate></item>
+    </channel></rss>""")
+    wp = _page("wp_api", "https://lgr.no/wp-json/wp/v2/posts", json.dumps([
+        {"date_gmt": "2025-06-03T10:00:00", "link": "https://lgr.no/nytt-rekkverk/", "title": {"rendered": "Nytt glassrekkverk levert &#8211; LGR"}},
+        {"date_gmt": "2026-01-10T08:00:00", "link": "https://lgr.no/ny-kollega/", "title": {"rendered": "Ny kollega i verkstedet"}},
+        {"date_gmt": "2099-01-01T08:00:00", "link": "https://lgr.no/framtid/", "title": {"rendered": "Feil dato i framtiden"}}]))
+    article = _page("article", "https://lgr.no/aapen-dag/", '<html><head><meta property="og:title" content="Åpen dag på verkstedet">'
+                    '<meta property="article:published_time" content="2025-09-01T09:00:00+02:00"></head><body><h1>Åpen dag</h1></body></html>')
+    home = _page("homepage", "https://lgr.no/", "<html><body></body></html>")
+    _extract_news(profile, SiteCapture(requested_url="https://lgr.no/", outcome="available", pages=[home, feed, wp, article]))
+    news = sorted((item["value"]["url"], item["value"]["date"]) for item in profile.claims.values() if item["field"] == "news_item")
+    assert news == [("https://lgr.no/aapen-dag/", "2025-09-01"), ("https://lgr.no/ny-kollega/", "2026-01-10"), ("https://lgr.no/nytt-rekkverk/", "2025-06-03")]
+
+
+def test_link_classes_match_whole_words():
+    from norway_company_agent.sitecrawl import _classify_links
+    page = _page("homepage", "https://lgr.no/", "")
+    page.links = [("https://lgr.no/innstillinger", "Innstillinger"), ("https://lgr.no/om", "Vi jobber med glass"), ("https://lgr.no/ledige-stillinger", "Jobb hos oss")]
+    assert _classify_links(page, "lgr.no")["careers"] == ["https://lgr.no/ledige-stillinger"]
+
+
+def test_site_builder_credit_is_not_a_description():
+    from norway_company_agent.site_extract import _good_description
+    assert not _good_description("Powered by SmugMug", "")
+    assert not _good_description("Vi bruker informasjonskapsler (cookies) for å gi deg en bedre opplevelse.", "")
+    assert _good_description("Lyngdal Glassrekkverk leverer rekkverk i glass og stål til hele Sørlandet.", "LGR")
+
+
+def test_short_word_inside_full_name_is_guessed():
+    assert guessed_domains("RSV GRUPPEN AS")[0] == "rsvgruppen.no"
+    assert guessed_domains("ABC AS") == []
+
+
+def test_group_title_with_scattered_name_words_is_not_exact():
+    facts = {"name": "STOREBRAND BANK ASA", "business_address": {"street": "Professor Kohts vei 9", "postal_code": "1366", "city": "LYSAKER"}}
+    capture = _capture("Pensjon, forsikring, bank og sparing. Professor Kohts vei 9, 1366 Lysaker", title="Storebrand – Pensjon, forsikring, bank og sparing",
+                       host="storebrand.no", footer="Storebrand – pensjon, forsikring, bank og sparing. 1366 Lysaker")
+    assert assess(capture, facts, "953299216", "guessed_domain")["status"] != "exact"
+
+
+def test_chain_location_in_structured_data_is_not_site_identity():
+    facts = {"name": "DOLLY DIMPLES EGERSUND AS", "business_address": {"street": "Lindøyveien 8", "postal_code": "4370", "city": "EGERSUND"}}
+    capture = _capture("Pizza i Stavanger, Sandnes og Egersund. Lindøyveien 8, 4370 Egersund", title="Dolly Dimples | Pizza i Stavanger", host="dolly.no",
+                       footer="Hinna Madla Egersund Lindøyveien 8 4370 Egersund")
+    capture.homepage.jsonld = [{"@type": "Restaurant", "name": f"Dolly Dimples {town}"} for town in ("Egersund", "Hinna", "Madla", "Sola")]
+    assert assess(capture, facts, "934652266", "guessed_domain")["status"] != "exact"
+
+
+def test_news_card_author_link_is_not_an_article():
+    from norway_company_agent.site_extract import _extract_news
+    profile = Profile("916617445", SnapshotStore(None))
+    home = _page("news", "https://lgr.no/nyheter", '<html><body><article><time datetime="2026-04-20">20. april 2026</time>'
+                 '<a href="https://lgr.no/nyheter?author=57cd1d">Kristine Moen Hansen</a></article></body></html>')
+    _extract_news(profile, SiteCapture(requested_url="https://lgr.no/", outcome="available", pages=[home]))
+    assert not any(item["field"] == "news_item" for item in profile.claims.values())
