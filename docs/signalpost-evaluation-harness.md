@@ -10,7 +10,7 @@ We combine independently checked findings from all submissions and Builderr's ow
 
 For each information type, 70% of its coverage score measures how many companies you covered and 30% measures how many individual facts you found. Example: the collection has 50 job postings across 20 companies. Finding 30 postings across 15 companies gives 60% of postings and 75% of companies: 70% × 75% + 30% × 60% = 70.5% for that information type. This feeds the 50 recall and coverage points; it is not the total score.
 
-The remaining points check precision and evidence (30), useful explanations (12) and ease of use (8). An entry qualifies with an official run and at least 65/100 overall. Coverage, recall and precision are scored dimensions, not separate qualification thresholds. Company-matching precision is separate from factual accuracy; fabricated financial values or a material wrong-company publication prevent the run from becoming official.
+The remaining points check precision and evidence (30), useful explanations (12) and ease of use (8). An entry qualifies with an official run, at least 65/100 overall, no material wrong-company match, at least 50% recall and at least 95% precision: at least 95% of checked published claims must be correct and attributed to the right company. Recall is also a qualification bar: an entry must find at least 50% of the facts we checked. From the 27 November 2026 review, precision points depend on how much you found: you get full precision points only if you found as much as the top 10% of entries, so an entry with a few correct facts gets a few points, not full marks. Company-matching precision is separate from factual accuracy; fabricated financial values or a material wrong-company publication prevent the run from becoming official.
 
 The exact requirements follow.
 
@@ -51,7 +51,7 @@ Recall and coverage control 50 points. For every external field family, coverage
 - Setup is reproducible with pinned dependencies and one evaluator command.
 - Source rights, secrets and outbound URL policy are documented and safe.
 
-Qualification is an official run with 65/100 or more. Official-run checks establish whether the run is valid; they do not create additional score bars. Final ranking uses the mean across every scheduled daily batch while an entrant has an active frozen version. An entrant-caused failed or missed batch scores zero after Builderr reproduces the failure in a clean evaluator run. A batch affected by Builderr's harness, infrastructure or a shared-source failure is void and rerun for every affected entrant with the same frozen code. Ties break on fewer wrong-company publications, then higher weighted company recall, then lower declared third-party cost.
+Qualification requires an official run, at least 65/100 overall, no material wrong-company match, at least 50% recall and at least 95% precision. Precision is the share of checked published claims that are correct and attributed to the right company: 95 correct claims out of 100 checked claims meets the precision bar; 94 does not. Official-run integrity checks still apply. Final ranking uses the mean across every scheduled daily batch while an entrant has an active frozen version. An entrant-caused failed or missed batch scores zero after Builderr reproduces the failure in a clean evaluator run. A batch affected by Builderr's harness, infrastructure or a shared-source failure is void and rerun for every affected entrant with the same frozen code. Ties break on fewer wrong-company publications, then higher weighted company recall, then lower declared third-party cost.
 
 ## Official run requirements
 
@@ -63,7 +63,7 @@ Qualification is an official run with 65/100 or more. Official-run checks establ
 
 Builderr provides the frozen official registry snapshot used for identity anchoring. External caches must be declared. Cached public-universe material is allowed, but the official score still enforces source timestamps, refresh behavior and the same evidence cutoff for everyone.
 
-The first submission is version 1. Entrants may then submit up to four revised exact commit hashes, for five versions total. Revisions close 18 October 2026, take effect only after being frozen for the next daily run, and never replace earlier batch results.
+The first submission is version 1. Entrants may then submit up to four revised exact commit hashes through 22 November 2026, for five versions total. Revisions take effect only after being frozen for the next daily run, and never replace earlier batch results.
 
 If the verified pool has fewer than 15 positive company-field opportunities across at least three external field families, recall is reported as not measured for that batch rather than as 0%. It remains a scored observation, not a qualification gate.
 

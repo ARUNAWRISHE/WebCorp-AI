@@ -3,7 +3,7 @@
 **To:** submit@builderr.ai
 **Subject:** Signalpost Round 1 submission, revision 2 (WebCorp-AI)
 
-The exact SHA of the commit tagged `submission-v2` is given in the email.
+The exact SHA of the commit tagged `submission-v2.1` is given in the email.
 
 ## Changes since revision 1 (`submission-v1`)
 
@@ -16,7 +16,7 @@ The exact SHA of the commit tagged `submission-v2` is given in the email.
   dates); large pages, broken HTTPS and short company names no longer lose sites; the NAV ad-detail sync uses spare
   run budget and the declared seed cache was rebuilt on 2026-11-27 (employer known for every active ad).
 - **Viewer.** Key facts (revenue, result, employees, leader, website, jobs, latest news, profiles) open each profile,
-  each with a one-click source view; deep links per organisation number.
+  each with a one-click source view; deep links per organisation number; single-row phone header.
 
 ## Results in this commit
 
@@ -29,7 +29,7 @@ The exact SHA of the commit tagged `submission-v2` is given in the email.
 
 ## Checklist
 
-- [x] Repository pushed; submission commit tagged `submission-v2`
+- [x] Repository pushed; submission commit tagged `submission-v2.1`
 - [x] CI workflow `clean-machine` runs on Ubuntu (fresh clone, `uv sync --frozen`, tests, live run)
 - [x] 100-company smoke test with refresh re-run (0 false changes); `reports/COST.md`
 - [x] One command, pinned dependencies (`uv.lock`, hash-pinned `requirements.txt`), Python ≥3.12

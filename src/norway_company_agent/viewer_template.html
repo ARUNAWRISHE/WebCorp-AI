@@ -118,6 +118,7 @@ button,input,select{font:inherit;color:inherit}
   box-shadow:1px 0 0 var(--line),0 1px 0 var(--line);transition:background .15s ease}
 .kf button:hover{background:var(--panel2)}
 .kf .kl{font-size:13px;font-weight:600;color:var(--muted)}
+.kf button.wide{grid-column:span 2}
 .kf .kv2{font-size:21px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums;overflow-wrap:break-word;max-width:100%}
 .kf .kv2.none{font-size:16px;font-weight:600;color:var(--muted)}
 .kf .kd{font-size:13px;color:var(--muted);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:100%}
@@ -177,6 +178,7 @@ body.modal-open{overflow:hidden}
 @media (max-width:600px){body{font-size:16px}.search kbd{display:none}.search input{padding-right:12px}.kv,.note,.facts,.mini{font-size:14.5px}.sg:last-child{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px}.sg:last-child .sc{flex:none}.search{order:5;flex-basis:100%}.btn span.lbl{display:none}.top{padding:8px 12px;gap:8px}.layout{padding:10px 10px}.strip{grid-template-columns:1fr;padding:8px 12px}.brand span{font-size:15px}.brand b{font-size:15px}.logo{width:32px;height:32px}.brand{margin-right:auto}}
 @keyframes slideDown{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
 @keyframes reopenIn{from{opacity:0;transform:translate(-10px,-50%)}to{opacity:1;transform:translate(0,-50%)}}
+@media (max-width:600px){.brand span{display:none}.top .btn{padding:8px 10px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
 .side-title-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -382,7 +384,9 @@ function summaryHtml(t){
 function kfHtml(c){
   if(!c.kf||!c.kf.length)return"";
   return'<div class="kf" role="list" aria-label="Key facts">'+c.kf.map(function(k){var none=/^(Not |None )/.test(k[1]);
-    return'<button type="button" role="listitem" data-act="details" data-sec="'+esc(k[3])+'" aria-haspopup="dialog" aria-label="'+esc(k[0]+": "+k[1]+". Show sources")+'">'+
+    // A long unbroken value (a domain) gets two columns instead of breaking at the dot.
+    var wide=k[1].indexOf(" ")<0&&k[1].length>11;
+    return'<button type="button" role="listitem"'+(wide?' class="wide"':'')+' data-act="details" data-sec="'+esc(k[3])+'" aria-haspopup="dialog" aria-label="'+esc(k[0]+": "+k[1]+". Show sources")+'">'+
       '<span class="kl">'+esc(k[0])+'</span><span class="kv2'+(none?" none":"")+'">'+esc(k[1])+'</span><span class="kd">'+esc(k[2])+'</span><span class="ks">Sources '+ic("chev",12)+'</span></button>'}).join("")+'</div>'}
 function detailHtml(c){
   var f=newest(c),ok=c.t==="completed",ec=c.ec,web=safe(c.w);
